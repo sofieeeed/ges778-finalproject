@@ -1,0 +1,426 @@
+"","FID","Lat","Lon","Type","Num","Inlet","Degr","DegrNote","Strahler","StrahNote","StrahRef","Ejecta","basin_id","score_preserve","score_inlet","score_order","score_type","score","rank"
+"1",0,36,-8.1,"CBL",1,"II",1,NA,1,NA,NA,"None.","CBL_1",0.25,0.5,0,1,0.336,325
+"2",1,22.1,-8.2,"CBL",2,"II",2,NA,1,NA,NA,"Largely eroded.","CBL_2",0.5,0.5,0,1,0.473,156
+"3",2,14.8,-51.7,"CBL",3,"II",2,NA,1,NA,NA,"Largely eroded.","CBL_3",0.5,0.5,0,1,0.473,156
+"4",3,12,-52.7,"CBL",4,"II",1,NA,1,NA,"Hynek et al. 2010","None.","CBL_4",0.25,0.5,0,1,0.336,325
+"5",4,10.2,-16.6,"CBL",5,"II",2,NA,1,NA,"Hynek et al. 2010","Minimally eroded.","CBL_5",0.5,0.5,0,1,0.473,156
+"6",5,7.1,38.5,"CBL",6,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","CBL_6",0.25,1,0.25,1,0.487,139
+"7",6,5.3,-58.6,"CBL",7,"VN",3,NA,2,NA,"Hynek et al. 2010","None.","CBL_7",0.75,1,0.25,1,0.76,3
+"8",7,-3.3,88.3,"CBL",8,"VN",1,NA,4,NA,"Hynek et al. 2010","None.","CBL_8",0.25,1,0.75,1,0.556,54
+"9",8,-5.8,42.8,"CBL",9,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","CBL_9",0.25,1,0.25,1,0.487,139
+"10",9,-5.9,-149.5,"CBL",10,"II",1,NA,1,NA,"Hynek et al. 2010","None.","CBL_10",0.25,0.5,0,1,0.336,325
+"11",10,-7,31.8,"CBL",11,"II",1,NA,1,NA,NA,"None.","CBL_11",0.25,0.5,0,1,0.336,325
+"12",11,-7.8,25.3,"CBL",12,"II",2,NA,1,NA,"Hynek et al. 2010","Largely eroded.","CBL_12",0.5,0.5,0,1,0.473,156
+"13",12,-8.3,128.7,"CBL",13,"VN",1,NA,6,NA,"Hynek et al. 2010","None.","CBL_13",0.25,1,1,1,0.59,39
+"14",13,-9.7,129.4,"CBL",14,"VN",2,NA,3,NA,"Hynek et al. 2010","None.","CBL_14",0.5,1,0.5,1,0.658,11
+"15",14,-13.3,176.6,"CBL",15,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","CBL_15",0.25,1,0.25,1,0.487,139
+"16",15,-13.8,142.5,"CBL",16,"II",1,NA,1,NA,"Hynek et al. 2010","None.","CBL_16",0.25,0.5,0,1,0.336,325
+"17",16,-15.2,61.3,"CBL",17,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","CBL_17",0.25,1,0.25,1,0.487,139
+"18",17,-18.8,59.2,"CBL",18,"VN",2,NA,3,NA,"Hynek et al. 2010","None.","CBL_18",0.5,1,0.5,1,0.658,11
+"19",18,-19.4,52,"CBL",19,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","CBL_19",0.25,1,0.25,1,0.487,139
+"20",19,-20.2,172,"CBL",20,"II",2,NA,1,NA,NA,"None.","CBL_20",0.5,0.5,0,1,0.473,156
+"21",20,55,-84.4,"CBL",21,"II",3,NA,1,NA,NA,"Partially eroded.","CBL_21",0.75,0.5,0,1,0.61,22
+"22",21,47.5,-68.7,"CBL",22,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","CBL_22",0.25,1,0.25,1,0.487,139
+"23",22,44.2,-57.1,"CBL",23,"II",1,NA,1,NA,"Hynek et al. 2010","None.","CBL_23",0.25,0.5,0,1,0.336,325
+"24",23,41.1,-2.9,"CBL",24,"II",3,NA,1,NA,"Hynek et al. 2010","Partially eroded.","CBL_24",0.75,0.5,0,1,0.61,22
+"25",24,38,38,"CBL",25,"II",1,NA,1,NA,NA,"None.","CBL_25",0.25,0.5,0,1,0.336,325
+"26",25,38.4,47.4,"CBL",26,"VN",1,NA,2,NA,NA,"None.","CBL_26",0.25,1,0.25,1,0.487,139
+"27",26,37.9,54.6,"CBL",27,"VN",1,NA,2,NA,NA,"None.","CBL_27",0.25,1,0.25,1,0.487,139
+"28",27,37.1,12.5,"CBL",28,"II",1,NA,1,NA,NA,"None.","CBL_28",0.25,0.5,0,1,0.336,325
+"29",28,35.8,-12.1,"CBL",29,"II",1,NA,1,NA,NA,"None.","CBL_29",0.25,0.5,0,1,0.336,325
+"30",29,35.7,-55.2,"CBL",30,"II",1,NA,1,NA,NA,"None.","CBL_30",0.25,0.5,0,1,0.336,325
+"31",30,36,-141.8,"CBL",31,"II",2,NA,1,NA,NA,"None.","CBL_31",0.5,0.5,0,1,0.473,156
+"32",31,34.7,-137.4,"CBL",32,"II",1,NA,1,NA,NA,"None.","CBL_32",0.25,0.5,0,1,0.336,325
+"33",32,34.7,-55.3,"CBL",33,"II",1,NA,1,NA,NA,"None.","CBL_33",0.25,0.5,0,1,0.336,325
+"34",33,33.3,-54.7,"CBL",34,"II",1,NA,1,NA,NA,"None.","CBL_34",0.25,0.5,0,1,0.336,325
+"35",34,33.1,-9.2,"CBL",35,"II",1,NA,1,NA,NA,"None.","CBL_35",0.25,0.5,0,1,0.336,325
+"36",35,34.4,3.2,"CBL",36,"II",1,"Basin is more heavily degraded than inlet valley.",1,NA,NA,"Inlet valley incises minimally eroded ejecta from nearby crater.","CBL_36",0.25,0.5,0,1,0.336,325
+"37",36,33.6,37.9,"CBL",37,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","CBL_37",0.25,1,0.25,1,0.487,139
+"38",37,32.2,52,"CBL",38,"II",1,NA,1,NA,"Hynek et al. 2010","None.","CBL_38",0.25,0.5,0,1,0.336,325
+"39",38,32.3,40.1,"CBL",39,"II",1,NA,1,NA,NA,"None.","CBL_39",0.25,0.5,0,1,0.336,325
+"40",39,31.6,-5.7,"CBL",40,"II",2,NA,1,NA,NA,"Largely eroded.","CBL_40",0.5,0.5,0,1,0.473,156
+"41",40,29.1,17.1,"CBL",41,"II",1,NA,1,NA,NA,"None.","CBL_41",0.25,0.5,0,1,0.336,325
+"42",41,29.6,56.5,"CBL",42,"II",1,NA,1,NA,NA,"None.","CBL_42",0.25,0.5,0,1,0.336,325
+"43",42,26.5,43.9,"CBL",43,"II",2,NA,1,NA,NA,"None.","CBL_43",0.5,0.5,0,1,0.473,156
+"44",43,26.2,37.5,"CBL",44,"II",2,NA,1,NA,NA,"Largely eroded.","CBL_44",0.5,0.5,0,1,0.473,156
+"45",44,26.2,24.1,"CBL",45,"II",2,NA,1,NA,NA,"Largely eroded.","CBL_45",0.5,0.5,0,1,0.473,156
+"46",45,27.1,21.4,"CBL",46,"II",2,NA,1,NA,"Hynek et al. 2010","Largely eroded.","CBL_46",0.5,0.5,0,1,0.473,156
+"47",46,26.5,19.1,"CBL",47,"II",2,NA,1,NA,NA,"None.","CBL_47",0.5,0.5,0,1,0.473,156
+"48",47,26.1,10,"CBL",48,"II",2,NA,1,NA,"Hynek et al. 2010","None.","CBL_48",0.5,0.5,0,1,0.473,156
+"49",48,27.7,-124.5,"CBL",49,"II",3,NA,1,NA,NA,"Minimally eroded.","CBL_49",0.75,0.5,0,1,0.61,22
+"50",49,25.1,-97.5,"CBL",50,"II",3,NA,2,"Valley formation associated with geothermal heat from Ceraunius Tholus (Fassett and Head 2007).","Hynek et al. 2010","Minimally eroded.","CBL_50",0.75,0.5,0.25,1,0.644,14
+"51",50,31.4,-12.9,"CBL",51,"II",3,NA,1,NA,"Hynek et al. 2010","Minimally eroded.","CBL_51",0.75,0.5,0,1,0.61,22
+"52",51,26.3,-7.8,"CBL",52,"II",1,NA,1,NA,NA,"None.","CBL_52",0.25,0.5,0,1,0.336,325
+"53",52,23.8,42,"CBL",53,"II",1,NA,1,NA,NA,"None.","CBL_53",0.25,0.5,0,1,0.336,325
+"54",53,21.4,58.1,"CBL",54,"II",2,NA,1,NA,NA,"Largely eroded.","CBL_54",0.5,0.5,0,1,0.473,156
+"55",54,21.4,37.8,"CBL",55,"II",2,NA,1,NA,NA,"Largely eroded.","CBL_55",0.5,0.5,0,1,0.473,156
+"56",55,20.4,-20.9,"CBL",56,"II",1,NA,1,NA,NA,"None.","CBL_56",0.25,0.5,0,1,0.336,325
+"57",56,18.1,-23,"CBL",57,"II",1,"Basin is more heavily degraded than inlet valley.",1,NA,NA,"None.","CBL_57",0.25,0.5,0,1,0.336,325
+"58",57,19.2,-18.6,"CBL",58,"II",1,NA,1,NA,NA,"None.","CBL_58",0.25,0.5,0,1,0.336,325
+"59",58,17.7,3.8,"CBL",59,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","CBL_59",0.25,1,0.25,1,0.487,139
+"60",59,19,4.9,"CBL",60,"II",2,NA,1,NA,NA,"None.","CBL_60",0.5,0.5,0,1,0.473,156
+"61",60,19.9,12,"CBL",61,"II",2,NA,2,NA,"Hynek et al. 2010","Largely eroded.","CBL_61",0.5,0.5,0.25,1,0.507,85
+"62",61,16.7,26.9,"CBL",62,"II",1,NA,1,NA,NA,"None.","CBL_62",0.25,0.5,0,1,0.336,325
+"63",62,16.2,-53.2,"CBL",63,"II",2,NA,1,NA,"Hynek et al. 2010","Minimally eroded.","CBL_63",0.5,0.5,0,1,0.473,156
+"64",63,14.3,-24.4,"CBL",64,"II",1,"Basin is more heavily degraded than inlet valley.",1,NA,NA,"None.","CBL_64",0.25,0.5,0,1,0.336,325
+"65",64,13,-14.2,"CBL",65,"II",1,NA,1,NA,NA,"None.","CBL_65",0.25,0.5,0,1,0.336,325
+"66",65,13.2,9.2,"CBL",66,"II",3,NA,2,NA,NA,"Almost completely eroded.","CBL_66",0.75,0.5,0.25,1,0.644,14
+"67",66,12.8,56.4,"CBL",67,"II",1,NA,1,NA,NA,"None.","CBL_67",0.25,0.5,0,1,0.336,325
+"68",67,10.6,39.5,"CBL",68,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","CBL_68",0.25,1,0.25,1,0.487,139
+"69",68,10.9,-14,"CBL",69,"II",2,NA,1,NA,NA,"Minimally eroded.","CBL_69",0.5,0.5,0,1,0.473,156
+"70",69,12.5,-49,"CBL",70,"II",1,"Basin is more heavily degraded than inlet valley.",1,NA,NA,"None.","CBL_70",0.25,0.5,0,1,0.336,325
+"71",70,11.6,-51.3,"CBL",71,"II",2,NA,1,NA,NA,"None.","CBL_71",0.5,0.5,0,1,0.473,156
+"72",71,8.4,-56.9,"CBL",72,"II",1,NA,1,NA,NA,"None.","CBL_72",0.25,0.5,0,1,0.336,325
+"73",72,8.2,-49.3,"CBL",73,"II",2,NA,1,NA,NA,"Almost completely eroded.","CBL_73",0.5,0.5,0,1,0.473,156
+"74",73,9.9,-46.6,"CBL",74,"II",3,NA,1,NA,NA,"Almost completely eroded.","CBL_74",0.75,0.5,0,1,0.61,22
+"75",74,7.8,-39.1,"CBL",75,"II",2,NA,1,NA,NA,"Almost completely eroded.","CBL_75",0.5,0.5,0,1,0.473,156
+"76",75,8,-26.2,"CBL",76,"II",1,NA,1,NA,"Hynek et al. 2010","None.","CBL_76",0.25,0.5,0,1,0.336,325
+"77",76,8.5,-15.8,"CBL",77,"II",2,NA,1,NA,NA,"Partially eroded.","CBL_77",0.5,0.5,0,1,0.473,156
+"78",77,5.8,107.4,"CBL",78,"II",2,NA,1,NA,NA,"None.","CBL_78",0.5,0.5,0,1,0.473,156
+"79",78,7,106.8,"CBL",79,"II",2,NA,1,NA,NA,"None.","CBL_79",0.5,0.5,0,1,0.473,156
+"80",79,5,28.2,"CBL",80,"II",1,NA,1,NA,NA,"None.","CBL_80",0.25,0.5,0,1,0.336,325
+"81",80,5.1,-50.8,"CBL",81,"II",1,NA,1,NA,NA,"None.","CBL_81",0.25,0.5,0,1,0.336,325
+"82",81,7,-53.5,"CBL",82,"II",3,NA,1,NA,NA,"Largely eroded.","CBL_82",0.75,0.5,0,1,0.61,22
+"83",82,2.4,-51.6,"CBL",83,"II",3,NA,2,"Inlet valley has only very minor tributaries.",NA,"Minimally eroded.","CBL_83",0.75,0.5,0.25,1,0.644,14
+"84",83,4.1,-40.5,"CBL",84,"II",1,NA,1,NA,NA,"None.","CBL_84",0.25,0.5,0,1,0.336,325
+"85",84,3.5,-40.2,"CBL",85,"II",1,NA,1,NA,NA,"None.","CBL_85",0.25,0.5,0,1,0.336,325
+"86",85,4,-38.6,"CBL",86,"II",1,NA,1,NA,NA,"None.","CBL_86",0.25,0.5,0,1,0.336,325
+"87",86,3.1,35.2,"CBL",87,"VN",1,NA,2,NA,NA,"None.","CBL_87",0.25,1,0.25,1,0.487,139
+"88",87,3.9,33.3,"CBL",88,"II",1,NA,1,NA,NA,"None.","CBL_88",0.25,0.5,0,1,0.336,325
+"89",88,3,45.5,"CBL",89,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","CBL_89",0.25,1,0.25,1,0.487,139
+"90",89,3.2,101.4,"CBL",90,"II",2,NA,1,NA,NA,"None.","CBL_90",0.5,0.5,0,1,0.473,156
+"91",90,3.7,113.5,"CBL",91,"II",3,NA,1,NA,NA,"None.","CBL_91",0.75,0.5,0,1,0.61,22
+"92",91,1.5,116.3,"CBL",92,"II",4,NA,1,NA,NA,"Minimally eroded.","CBL_92",1,0.5,0,1,0.746,4
+"93",92,-1.7,-49.2,"CBL",93,"II",1,NA,1,NA,NA,"None.","CBL_93",0.25,0.5,0,1,0.336,325
+"94",93,-1.4,-39.7,"CBL",94,"II",2,NA,2,"Inlet valley has only very minor tributaries.","Hynek et al. 2010","Largely eroded.","CBL_94",0.5,0.5,0.25,1,0.507,85
+"95",94,-1.4,-36.9,"CBL",95,"II",2,NA,1,NA,NA,"None.","CBL_95",0.5,0.5,0,1,0.473,156
+"96",95,-2.9,67.7,"CBL",96,"II",2,NA,1,NA,NA,"Largely eroded.","CBL_96",0.5,0.5,0,1,0.473,156
+"97",96,-5.2,137.8,"CBL",97,"VN",2,NA,4,NA,"Hynek et al. 2010","Largely eroded.","CBL_97",0.5,1,0.75,1,0.692,6
+"98",97,-6.3,40.6,"CBL",98,"II",1,NA,1,NA,NA,"None.","CBL_98",0.25,0.5,0,1,0.336,325
+"99",98,-4.8,2,"CBL",99,"II",2,NA,1,NA,"Hynek et al. 2010","Partially eroded.","CBL_99",0.5,0.5,0,1,0.473,156
+"100",99,-6.3,-4.4,"CBL",100,"II",1,NA,1,NA,NA,"None.","CBL_100",0.25,0.5,0,1,0.336,325
+"101",100,-9.3,-159.4,"CBL",101,"II",1,NA,1,NA,NA,"None.","CBL_101",0.25,0.5,0,1,0.336,325
+"102",101,-8.2,-159.4,"CBL",102,"II",1,NA,1,NA,NA,"None.","CBL_102",0.25,0.5,0,1,0.336,325
+"103",102,-9.9,-158.1,"CBL",103,"II",2,NA,1,NA,NA,"Largely eroded.","CBL_103",0.5,0.5,0,1,0.473,156
+"104",103,-9.5,-148,"CBL",104,"II",1,NA,1,NA,NA,"None.","CBL_104",0.25,0.5,0,1,0.336,325
+"105",104,-7.7,-146.6,"CBL",105,"II",1,NA,1,NA,NA,"None.","CBL_105",0.25,0.5,0,1,0.336,325
+"106",105,-10,-53.7,"CBL",106,"II",2,NA,1,NA,NA,"None.","CBL_106",0.5,0.5,0,1,0.473,156
+"107",106,-9.6,-11.1,"CBL",107,"II",2,NA,1,NA,NA,"None.","CBL_107",0.5,0.5,0,1,0.473,156
+"108",107,-8.2,3,"CBL",108,"II",1,NA,1,NA,NA,"None.","CBL_108",0.25,0.5,0,1,0.336,325
+"109",108,-7.8,30.4,"CBL",109,"II",1,NA,1,NA,NA,"None.","CBL_109",0.25,0.5,0,1,0.336,325
+"110",109,-9,38.1,"CBL",110,"II",1,NA,1,NA,NA,"None.","CBL_110",0.25,0.5,0,1,0.336,325
+"111",110,-9.6,144.1,"CBL",111,"II",3,NA,1,NA,"Hynek et al. 2010","None.","CBL_111",0.75,0.5,0,1,0.61,22
+"112",111,-9.4,148.8,"CBL",112,"II",2,NA,1,NA,"Hynek et al. 2010","None.","CBL_112",0.5,0.5,0,1,0.473,156
+"113",112,-10.6,139.7,"CBL",113,"II",2,NA,1,NA,"Hynek et al. 2010","Largely eroded.","CBL_113",0.5,0.5,0,1,0.473,156
+"114",113,-10.8,136.4,"CBL",114,"II",1,NA,1,NA,NA,"None.","CBL_114",0.25,0.5,0,1,0.336,325
+"115",114,-11.3,131.4,"CBL",115,"VN",2,"Level of basin degradation is more consistent with a Robbins and Hynek (2012) basin degradation state of 1.",2,NA,"Hynek et al. 2010","None.","CBL_115",0.5,1,0.25,1,0.624,21
+"116",115,-11.5,124.6,"CBL",116,"II",1,NA,1,NA,NA,"None.","CBL_116",0.25,0.5,0,1,0.336,325
+"117",116,-12,123.7,"CBL",117,"II",1,NA,1,NA,NA,"Largely eroded.","CBL_117",0.25,0.5,0,1,0.336,325
+"118",117,-10.8,91.2,"CBL",118,"II",2,NA,1,NA,NA,"Partially eroded.","CBL_118",0.5,0.5,0,1,0.473,156
+"119",118,-11.1,18.8,"CBL",119,"II",1,NA,1,NA,NA,"None.","CBL_119",0.25,0.5,0,1,0.336,325
+"120",119,-11.6,16.5,"CBL",120,"II",1,NA,1,NA,"Hynek et al. 2010","None.","CBL_120",0.25,0.5,0,1,0.336,325
+"121",120,-11.6,12,"CBL",121,"II",2,NA,1,NA,NA,"None.","CBL_121",0.5,0.5,0,1,0.473,156
+"122",121,-12.2,-17,"CBL",122,"II",1,NA,1,NA,NA,"None.","CBL_122",0.25,0.5,0,1,0.336,325
+"123",122,-12.1,-163.4,"CBL",123,"II",2,NA,1,NA,NA,"None.","CBL_123",0.5,0.5,0,1,0.473,156
+"124",123,-13.7,6.8,"CBL",124,"II",1,NA,1,NA,NA,"None.","CBL_124",0.25,0.5,0,1,0.336,325
+"125",124,-13.9,40.4,"CBL",125,"II",1,NA,1,NA,NA,"None.","CBL_125",0.25,0.5,0,1,0.336,325
+"126",125,-13.3,50.5,"CBL",126,"VN",2,NA,3,NA,NA,"None.","CBL_126",0.5,1,0.5,1,0.658,11
+"127",126,-13.9,78.5,"CBL",127,"II",2,NA,1,NA,NA,"None.","CBL_127",0.5,0.5,0,1,0.473,156
+"128",127,-13.8,99.1,"CBL",128,"II",1,NA,1,NA,NA,"None.","CBL_128",0.25,0.5,0,1,0.336,325
+"129",128,-13.4,124.9,"CBL",129,"II",1,NA,1,NA,NA,"None.","CBL_129",0.25,0.5,0,1,0.336,325
+"130",129,-16.7,169.4,"CBL",130,"II",2,NA,1,NA,NA,"None.","CBL_130",0.5,0.5,0,1,0.473,156
+"131",130,-15.6,79.3,"CBL",131,"II",1,NA,1,NA,NA,"None.","CBL_131",0.25,0.5,0,1,0.336,325
+"132",131,-16.2,45.9,"CBL",132,"VN",1,NA,2,NA,NA,"None.","CBL_132",0.25,1,0.25,1,0.487,139
+"133",132,-16.9,45.9,"CBL",133,"II",2,NA,1,NA,NA,"None.","CBL_133",0.5,0.5,0,1,0.473,156
+"134",133,-17.5,44.9,"CBL",134,"II",1,NA,1,NA,NA,"None.","CBL_134",0.25,0.5,0,1,0.336,325
+"135",134,-16.7,28.9,"CBL",135,"II",1,NA,1,NA,NA,"None.","CBL_135",0.25,0.5,0,1,0.336,325
+"136",135,-16.5,25.7,"CBL",136,"II",1,NA,1,NA,NA,"None.","CBL_136",0.25,0.5,0,1,0.336,325
+"137",136,-16.9,-37.8,"CBL",137,"II",1,NA,1,NA,NA,"None.","CBL_137",0.25,0.5,0,1,0.336,325
+"138",137,-15.5,-155.5,"CBL",138,"II",2,NA,1,NA,NA,"Largely eroded.","CBL_138",0.5,0.5,0,1,0.473,156
+"139",138,-19.5,-13.3,"CBL",139,"II",1,NA,1,NA,NA,"None.","CBL_139",0.25,0.5,0,1,0.336,325
+"140",139,-19.9,-2.9,"CBL",140,"II",1,NA,1,NA,NA,"None.","CBL_140",0.25,0.5,0,1,0.336,325
+"141",140,-19.6,46.2,"CBL",141,"II",2,NA,2,NA,NA,"None.","CBL_141",0.5,0.5,0.25,1,0.507,85
+"142",141,-19.4,53.8,"CBL",142,"VN",3,"Level of basin degradation is more consistent with a Robbins and Hynek (2012) basin degradation state of 2.",3,NA,"Hynek et al. 2010","None.","CBL_142",0.75,1,0.5,1,0.795,1
+"143",142,-19.7,75.7,"CBL",143,"VN",1,NA,3,NA,"Hynek et al. 2010","None.","CBL_143",0.25,1,0.5,1,0.521,82
+"144",143,-18.2,79.8,"CBL",144,"II",1,NA,1,NA,NA,"None.","CBL_144",0.25,0.5,0,1,0.336,325
+"145",144,-19.6,84.3,"CBL",145,"II",2,NA,1,NA,NA,"None.","CBL_145",0.5,0.5,0,1,0.473,156
+"146",145,-20.4,176.9,"CBL",146,"II",1,NA,1,NA,NA,"None.","CBL_146",0.25,0.5,0,1,0.336,325
+"147",146,-21.8,162.7,"CBL",147,"VN",1,NA,2,NA,NA,"None.","CBL_147",0.25,1,0.25,1,0.487,139
+"148",147,-20.5,47.4,"CBL",148,"II",1,NA,1,NA,"Hynek et al. 2010","None.","CBL_148",0.25,0.5,0,1,0.336,325
+"149",148,-22.6,-56.6,"CBL",149,"II",2,NA,1,NA,"Hynek et al. 2010","Partially eroded.","CBL_149",0.5,0.5,0,1,0.473,156
+"150",149,-23.4,-169.1,"CBL",150,"II",1,NA,1,NA,NA,"None.","CBL_150",0.25,0.5,0,1,0.336,325
+"151",150,-24.2,-44.9,"CBL",151,"II",1,NA,1,NA,NA,"None.","CBL_151",0.25,0.5,0,1,0.336,325
+"152",151,-25.1,-8.4,"CBL",152,"II",1,NA,1,NA,NA,"None.","CBL_152",0.25,0.5,0,1,0.336,325
+"153",152,-23.8,52.6,"CBL",153,"II",3,NA,1,NA,NA,"None.","CBL_153",0.75,0.5,0,1,0.61,22
+"154",153,-25.3,71.8,"CBL",154,"II",1,NA,1,NA,"Hynek et al. 2010","Largely eroded.","CBL_154",0.25,0.5,0,1,0.336,325
+"155",154,-24.4,86.6,"CBL",155,"II",2,NA,1,NA,"Hynek et al. 2010","None.","CBL_155",0.5,0.5,0,1,0.473,156
+"156",155,-27.6,141.5,"CBL",156,"II",1,NA,1,NA,"Hynek et al. 2010","None.","CBL_156",0.25,0.5,0,1,0.336,325
+"157",156,-27.3,127.7,"CBL",157,"VN",1,NA,3,NA,"Hynek et al. 2010","None.","CBL_157",0.25,1,0.5,1,0.521,82
+"158",157,-25.7,97.5,"CBL",158,"VN",3,"Level of basin degradation is more consistent with a Robbins and Hynek (2012) basin degradation state of 1.",3,NA,"Hynek et al. 2010","None.","CBL_158",0.75,1,0.5,1,0.795,1
+"159",158,-27.4,67.5,"CBL",159,"II",1,NA,1,NA,NA,"None.","CBL_159",0.25,0.5,0,1,0.336,325
+"160",159,-25.8,-173.8,"CBL",160,"II",1,NA,1,NA,NA,"None.","CBL_160",0.25,0.5,0,1,0.336,325
+"161",160,-28.6,-167.2,"CBL",161,"II",1,NA,1,NA,NA,"None.","CBL_161",0.25,0.5,0,1,0.336,325
+"162",161,-29.3,-32.1,"CBL",162,"II",1,NA,1,NA,NA,"None.","CBL_162",0.25,0.5,0,1,0.336,325
+"163",162,-28.8,-6.6,"CBL",163,"II",1,NA,1,NA,"Hynek et al. 2010","None.","CBL_163",0.25,0.5,0,1,0.336,325
+"164",163,-29,139.1,"CBL",164,"II",1,NA,1,NA,NA,"None.","CBL_164",0.25,0.5,0,1,0.336,325
+"165",164,-31.5,128.3,"CBL",165,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","CBL_165",0.25,1,0.25,1,0.487,139
+"166",165,-30.9,35.8,"CBL",166,"II",1,NA,1,NA,NA,"None.","CBL_166",0.25,0.5,0,1,0.336,325
+"167",166,-30.1,32.5,"CBL",167,"II",1,NA,1,NA,NA,"None.","CBL_167",0.25,0.5,0,1,0.336,325
+"168",167,-31.3,20.1,"CBL",168,"II",1,NA,1,NA,NA,"None.","CBL_168",0.25,0.5,0,1,0.336,325
+"169",168,-32.5,10.6,"CBL",169,"II",1,NA,2,"Inlet valley has only very minor tributaries.","Hynek et al. 2010","None.","CBL_169",0.25,0.5,0.25,1,0.371,324
+"170",169,-31.4,-10.9,"CBL",170,"II",1,NA,1,NA,NA,"None.","CBL_170",0.25,0.5,0,1,0.336,325
+"171",170,-31.5,-20.3,"CBL",171,"II",1,NA,1,NA,NA,"None.","CBL_171",0.25,0.5,0,1,0.336,325
+"172",171,-32,-22.2,"CBL",172,"II",1,NA,1,NA,NA,"None.","CBL_172",0.25,0.5,0,1,0.336,325
+"173",172,-30.7,-102.9,"CBL",173,"II",1,NA,1,NA,NA,"None.","CBL_173",0.25,0.5,0,1,0.336,325
+"174",173,-33.8,-48.6,"CBL",174,"II",1,NA,1,NA,"Hynek et al. 2010","None.","CBL_174",0.25,0.5,0,1,0.336,325
+"175",174,-34.9,-48,"CBL",175,"II",1,NA,1,NA,"Hynek et al. 2010","None.","CBL_175",0.25,0.5,0,1,0.336,325
+"176",175,-33.2,-32.4,"CBL",176,"II",1,NA,1,NA,NA,"None.","CBL_176",0.25,0.5,0,1,0.336,325
+"177",176,-34.6,-31.9,"CBL",177,"II",1,NA,1,NA,NA,"None.","CBL_177",0.25,0.5,0,1,0.336,325
+"178",177,-34.4,-13,"CBL",178,"II",2,NA,1,NA,"Hynek et al. 2010","None.","CBL_178",0.5,0.5,0,1,0.473,156
+"179",178,-34.3,15.2,"CBL",179,"II",2,NA,1,NA,NA,"None.","CBL_179",0.5,0.5,0,1,0.473,156
+"180",179,-34.2,18.2,"CBL",180,"II",2,NA,1,NA,NA,"None.","CBL_180",0.5,0.5,0,1,0.473,156
+"181",180,-33.9,45.3,"CBL",181,"II",2,NA,1,NA,NA,"None.","CBL_181",0.5,0.5,0,1,0.473,156
+"182",181,-33.6,48.1,"CBL",182,"II",2,NA,1,NA,NA,"None.","CBL_182",0.5,0.5,0,1,0.473,156
+"183",182,-37.7,37.5,"CBL",183,"II",1,NA,1,NA,NA,"None.","CBL_183",0.25,0.5,0,1,0.336,325
+"184",183,-37.4,10.5,"CBL",184,"II",1,NA,1,NA,NA,"None.","CBL_184",0.25,0.5,0,1,0.336,325
+"185",184,-36.4,-7.5,"CBL",185,"II",1,NA,1,NA,NA,"None.","CBL_185",0.25,0.5,0,1,0.336,325
+"186",185,-37.9,-69.1,"CBL",186,"II",2,NA,1,NA,NA,"None.","CBL_186",0.5,0.5,0,1,0.473,156
+"187",186,-36.6,-72.8,"CBL",187,"II",1,NA,1,NA,"Hynek et al. 2010","None.","CBL_187",0.25,0.5,0,1,0.336,325
+"188",187,-39.5,-12.6,"CBL",188,"II",1,NA,1,NA,"Hynek et al. 2010","None.","CBL_188",0.25,0.5,0,1,0.336,325
+"189",188,-39.1,23.9,"CBL",189,"II",2,NA,1,NA,NA,"None.","CBL_189",0.5,0.5,0,1,0.473,156
+"190",189,-40.7,43.6,"CBL",190,"II",2,NA,1,NA,"Hynek et al. 2010","None.","CBL_190",0.5,0.5,0,1,0.473,156
+"191",190,-41.5,-0.5,"CBL",191,"II",1,NA,1,NA,NA,"None.","CBL_191",0.25,0.5,0,1,0.336,325
+"192",191,-41.3,-62.5,"CBL",192,"II",2,NA,2,NA,"Hynek et al. 2010","None.","CBL_192",0.5,0.5,0.25,1,0.507,85
+"193",192,-41.4,-76.3,"CBL",193,"II",2,NA,1,NA,NA,"None.","CBL_193",0.5,0.5,0,1,0.473,156
+"194",193,-42.5,-150.7,"CBL",194,"II",1,NA,1,NA,NA,"None.","CBL_194",0.25,0.5,0,1,0.336,325
+"195",194,-45.3,122.8,"CBL",195,"II",1,NA,1,NA,NA,"None.","CBL_195",0.25,0.5,0,1,0.336,325
+"196",195,-46.3,-163.8,"CBL",196,"II",1,NA,1,NA,NA,"Largely eroded.","CBL_196",0.25,0.5,0,1,0.336,325
+"197",196,-48.3,-13.2,"CBL",197,"II",1,NA,1,NA,"Hynek et al. 2010","None.","CBL_197",0.25,0.5,0,1,0.336,325
+"198",197,-54.4,-100.4,"CBL",198,"II",1,NA,1,NA,NA,"None.","CBL_198",0.25,0.5,0,1,0.336,325
+"199",198,22.1,66.8,"CBL",199,"II",3,NA,1,NA,NA,"Largely eroded.","CBL_199",0.75,0.5,0,1,0.61,22
+"200",199,-9.9,144.5,"CBL",200,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","CBL_200",0.25,1,0.25,1,0.487,139
+"201",200,-12,125.1,"CBL",201,"II",1,NA,1,NA,NA,"None.","CBL_201",0.25,0.5,0,1,0.336,325
+"202",201,-37.5,-158.8,"CBL",202,"II",3,NA,1,NA,NA,"Minimally eroded.","CBL_202",0.75,0.5,0,1,0.61,22
+"203",202,-24,-33.3,"CBL",203,"VN",1,NA,3,NA,NA,"Inlet valley incises largely eroded ejecta from nearby crater.","CBL_203",0.25,1,0.5,1,0.521,82
+"204",203,-26,-34,"CBL",204,"VN",2,NA,4,NA,"Hynek et al. 2010","Largely eroded.","CBL_204",0.5,1,0.75,1,0.692,6
+"205",204,20.7,75.8,"CBL",205,"II",3,NA,1,NA,NA,"Minimally eroded.","CBL_205",0.75,0.5,0,1,0.61,22
+"206",205,1.5,116.9,"OBL",1,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",3,NA,"Hynek et al. 2010","None.","OBL_1",0.25,1,0.5,0.75,0.501,89
+"207",206,-9.3,151.8,"OBL",2,"VN",1,NA,3,"Value taken from outlet valley system.",NA,"None.","OBL_2",0.25,1,0.5,0.75,0.501,89
+"208",207,-15.2,166.8,"OBL",3,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",2,NA,"Hynek et al. 2010","None.","OBL_3",0.25,1,0.25,0.75,0.466,208
+"209",208,-14.6,-174.9,"OBL",4,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_4",0.25,1,0.25,0.75,0.466,208
+"210",209,-10.3,-161.6,"OBL",5,"VN",2,"Level of basin degradation is more consistent with a Robbins and Hynek (2012) basin degradation state of 1.",4,NA,"Hynek et al. 2010","None.","OBL_5",0.5,1,0.75,0.75,0.672,8
+"211",210,-11.5,152.8,"OBL",6,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_6",0.25,1,0.25,0.75,0.466,208
+"212",211,-12.4,157.1,"OBL",7,"VN",1,NA,5,NA,"Hynek et al. 2010","None.","OBL_7",0.25,1,1,0.75,0.569,40
+"213",212,18.3,42.2,"OBL",8,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",4,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_8",0.25,1,0.75,0.75,0.535,55
+"214",213,27.5,59.7,"OBL",9,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",3,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_9",0.25,1,0.5,0.75,0.501,89
+"215",214,21.1,60.9,"OBL",10,"VN",1,NA,0,"Insufficient image coverage to confidently assign a Strahler Order.",NA,"None.","OBL_10",0.25,1,0,0.75,0.432,296
+"216",215,26.6,63,"OBL",11,"VN",1,NA,1,"Paleolake is directly fed by the outlet of open-basin lake 10",NA,"None.","OBL_11",0.25,1,0,0.75,0.432,296
+"217",216,-1.3,101,"OBL",12,"VN",0,"Paleolake is contained within a heavily degraded crater not mapped by Robbins and Hynek (2012).",3,NA,"Hynek et al. 2010","None.","OBL_12",0.25,1,0.5,0.75,0.501,89
+"218",217,0.9,102,"OBL",13,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",3,NA,"Hynek et al. 2010","None.","OBL_13",0.25,1,0.5,0.75,0.501,89
+"219",218,2.4,102.4,"OBL",14,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",2,NA,"Hynek et al. 2010","None.","OBL_14",0.25,1,0.25,0.75,0.466,208
+"220",219,-18.3,-169.2,"OBL",15,"VN",1,NA,3,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_15",0.25,1,0.5,0.75,0.501,89
+"221",220,-21.7,-12.3,"OBL",16,"VN",0,"Paleolake is contained within a heavily degraded crater not mapped by Robbins and Hynek (2012).",6,NA,"Hynek et al. 2010","None.","OBL_16",0.25,1,1,0.75,0.569,40
+"222",221,25.6,-8.6,"OBL",17,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_17",0.25,1,0.25,0.75,0.466,208
+"223",222,-8.8,-7.2,"OBL",18,"VN",1,NA,3,NA,"Hynek et al. 2010","None.","OBL_18",0.25,1,0.5,0.75,0.501,89
+"224",223,-10.6,2.8,"OBL",19,"VN",1,NA,5,NA,"Hynek et al. 2010","None.","OBL_19",0.25,1,1,0.75,0.569,40
+"225",224,31.3,60.1,"OBL",20,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_20",0.25,1,0.25,0.75,0.466,208
+"226",225,30.9,63,"OBL",21,"VN",1,NA,3,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_21",0.25,1,0.5,0.75,0.501,89
+"227",226,-3.7,78.4,"OBL",22,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",2,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_22",0.25,1,0.25,0.75,0.466,208
+"228",227,-2.4,85,"OBL",23,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",4,NA,"Hynek et al. 2010","None.","OBL_23",0.25,1,0.75,0.75,0.535,55
+"229",228,-4.5,85,"OBL",24,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",2,NA,NA,"None.","OBL_24",0.25,1,0.25,0.75,0.466,208
+"230",229,-0.1,89.7,"OBL",25,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_25",0.25,1,0.25,0.75,0.466,208
+"231",230,-4.6,90,"OBL",26,"VN",1,NA,5,NA,"Hynek et al. 2010","None.","OBL_26",0.25,1,1,0.75,0.569,40
+"232",231,-2.8,108.2,"OBL",27,"VN",1,NA,3,NA,"Hynek et al. 2010","None.","OBL_27",0.25,1,0.5,0.75,0.501,89
+"233",232,-4,109.2,"OBL",28,"VN",1,NA,3,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_28",0.25,1,0.5,0.75,0.501,89
+"234",233,-2.7,110.9,"OBL",29,"VN",1,NA,4,NA,"Hynek et al. 2010","None.","OBL_29",0.25,1,0.75,0.75,0.535,55
+"235",234,-11.7,144.1,"OBL",30,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_30",0.25,1,0.25,0.75,0.466,208
+"236",235,-10.8,154.5,"OBL",31,"VN",1,NA,1,"Inlet valley is clearly buried by younger materials.","Hynek et al. 2010","None.","OBL_31",0.25,1,0,0.75,0.432,296
+"237",236,-23.1,-23.5,"OBL",32,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_32",0.25,1,0.25,0.75,0.466,208
+"238",237,-5.5,-5.3,"OBL",33,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_33",0.25,1,0.25,0.75,0.466,208
+"239",238,-3.4,102.3,"OBL",34,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",3,"Inlet valleys are heavily eroded and modified so value is uncertain.",NA,"None.","OBL_34",0.25,1,0.5,0.75,0.501,89
+"240",239,-27.9,3.9,"OBL",35,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",4,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_35",0.25,1,0.75,0.75,0.535,55
+"241",240,13.2,31,"OBL",36,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",3,NA,"Hynek et al. 2010","None.","OBL_36",0.25,1,0.5,0.75,0.501,89
+"242",241,10,31.6,"OBL",37,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",6,NA,"Hynek et al. 2010","None.","OBL_37",0.25,1,1,0.75,0.569,40
+"243",242,1.3,35.5,"OBL",38,"VN",1,NA,4,NA,"Hynek et al. 2010","None.","OBL_38",0.25,1,0.75,0.75,0.535,55
+"244",243,-6.4,42,"OBL",39,"VN",1,NA,4,NA,"Hynek et al. 2010","None.","OBL_39",0.25,1,0.75,0.75,0.535,55
+"245",244,29.9,25.6,"OBL",40,"VN",1,NA,1,"Paleolake is directly fed by the outlet of open-basin lake 117","Hynek et al. 2010","None.","OBL_40",0.25,1,0,0.75,0.432,296
+"246",245,24.4,31.7,"OBL",41,"VN",1,NA,2,"Inlet valleys are heavily eroded and modified so value is uncertain.","Hynek et al. 2010","None.","OBL_41",0.25,1,0.25,0.75,0.466,208
+"247",246,20,36.4,"OBL",42,"VN",1,NA,4,NA,"Hynek et al. 2010","None.","OBL_42",0.25,1,0.75,0.75,0.535,55
+"248",247,19,35.1,"OBL",43,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_43",0.25,1,0.25,0.75,0.466,208
+"249",248,16.7,33.6,"OBL",44,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",3,NA,NA,"None.","OBL_44",0.25,1,0.5,0.75,0.501,89
+"250",249,18.4,77.7,"OBL",45,"VN",1,NA,3,NA,"Schon et al. 2012","None.","OBL_45",0.25,1,0.5,0.75,0.501,89
+"251",250,-10.3,127.2,"OBL",46,"VN",0,"Paleolake is contained within a heavily degraded crater not mapped by Robbins and Hynek (2012).",3,NA,"Hynek et al. 2010","None.","OBL_46",0.25,1,0.5,0.75,0.501,89
+"252",251,-10.4,128,"OBL",47,"VN",1,NA,3,NA,"Hynek et al. 2010","None.","OBL_47",0.25,1,0.5,0.75,0.501,89
+"253",252,-7.3,131.1,"OBL",48,"VN",1,NA,3,NA,"Hynek et al. 2010","None.","OBL_48",0.25,1,0.5,0.75,0.501,89
+"254",253,-4.6,127.1,"OBL",49,"VN",1,NA,5,NA,"Hynek et al. 2010","None.","OBL_49",0.25,1,1,0.75,0.569,40
+"255",254,-14.4,175.4,"OBL",50,"VN",1,NA,5,NA,"Hynek et al. 2010","None.","OBL_50",0.25,1,1,0.75,0.569,40
+"256",255,-30.1,176.6,"OBL",51,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",3,NA,"Hynek et al. 2010","None.","OBL_51",0.25,1,0.5,0.75,0.501,89
+"257",256,8.5,-48,"OBL",52,"VN",1,NA,3,NA,"Hynek et al. 2010","None.","OBL_52",0.25,1,0.5,0.75,0.501,89
+"258",257,33.8,17.1,"OBL",53,"VN",1,NA,3,NA,"Hynek et al. 2010","None.","OBL_53",0.25,1,0.5,0.75,0.501,89
+"259",258,34.6,18.2,"OBL",54,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_54",0.25,1,0.25,0.75,0.466,208
+"260",259,34.2,18,"OBL",55,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_55",0.25,1,0.25,0.75,0.466,208
+"261",260,-12.1,-155.8,"OBL",56,"VN",1,NA,1,"Inlet valley is clearly buried by younger materials.","Hynek et al. 2010","None.","OBL_56",0.25,1,0,0.75,0.432,296
+"262",261,-15.4,-158.6,"OBL",57,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",2,NA,"Hynek et al. 2010","None.","OBL_57",0.25,1,0.25,0.75,0.466,208
+"263",262,27.9,26.6,"OBL",58,"VN",1,NA,1,"Inlet valley is clearly buried by younger materials.","Hynek et al. 2010","None.","OBL_58",0.25,1,0,0.75,0.432,296
+"264",263,-20.3,59.6,"OBL",59,"VN",1,NA,3,"Inlet valleys are heavily eroded and modified so value is uncertain.",NA,"None.","OBL_59",0.25,1,0.5,0.75,0.501,89
+"265",264,-21,60.6,"OBL",60,"VN",1,NA,2,"Inlet valleys are heavily eroded and modified so value is uncertain.",NA,"None.","OBL_60",0.25,1,0.25,0.75,0.466,208
+"266",265,-0.8,125.2,"OBL",63,"VN",1,NA,4,NA,"Hynek et al. 2010","None.","OBL_63",0.25,1,0.75,0.75,0.535,55
+"267",266,-1.6,126.6,"OBL",64,"VN",1,NA,4,NA,"Hynek et al. 2010","None.","OBL_64",0.25,1,0.75,0.75,0.535,55
+"268",267,-23.4,-12.3,"OBL",65,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_65",0.25,1,0.25,0.75,0.466,208
+"269",268,-19.4,-6.3,"OBL",66,"VN",1,NA,4,NA,"Hynek et al. 2010","None.","OBL_66",0.25,1,0.75,0.75,0.535,55
+"270",269,-21.5,4.1,"OBL",67,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_67",0.25,1,0.25,0.75,0.466,208
+"271",270,-10.3,151.4,"OBL",68,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",1,"Value taken from outlet valley system.",NA,"None.","OBL_68",0.25,1,0,0.75,0.432,296
+"272",271,27.3,61.4,"OBL",69,"VN",1,NA,1,"Paleolake is directly fed by the outlet of open-basin lake 11",NA,"None.","OBL_69",0.25,1,0,0.75,0.432,296
+"273",272,-6.9,135.4,"OBL",70,"VN",1,NA,3,NA,"Hynek et al. 2010","None.","OBL_70",0.25,1,0.5,0.75,0.501,89
+"274",273,-6.7,136.5,"OBL",71,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",4,NA,"Hynek et al. 2010","None.","OBL_71",0.25,1,0.75,0.75,0.535,55
+"275",274,-9.4,134.9,"OBL",72,"VN",1,NA,4,NA,"Hynek et al. 2010","None.","OBL_72",0.25,1,0.75,0.75,0.535,55
+"276",275,-11.2,134.1,"OBL",73,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",4,NA,"Hynek et al. 2010","None.","OBL_73",0.25,1,0.75,0.75,0.535,55
+"277",276,-9.5,-167.2,"OBL",74,"VN",2,NA,2,"Inlet valleys are heavily eroded and modified so value is uncertain.",NA,"None.","OBL_74",0.5,1,0.25,0.75,0.603,34
+"278",277,-10.2,-165.6,"OBL",75,"VN",1,NA,3,NA,"Hynek et al. 2010","None.","OBL_75",0.25,1,0.5,0.75,0.501,89
+"279",278,-5.9,-162.9,"OBL",76,"VN",0,"Paleolake is contained within a heavily degraded crater not mapped by Robbins and Hynek (2012).",2,NA,"Hynek et al. 2010","None.","OBL_76",0.25,1,0.25,0.75,0.466,208
+"280",279,-23.2,134.5,"OBL",77,"VN",1,NA,3,"Inlet valleys are heavily eroded and modified so value is uncertain.",NA,"None.","OBL_77",0.25,1,0.5,0.75,0.501,89
+"281",280,0.1,123.3,"OBL",78,"VN",2,NA,4,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_78",0.5,1,0.75,0.75,0.672,8
+"282",281,-14,161.1,"OBL",79,"VN",1,NA,2,"Inlet valleys are heavily eroded and modified so value is uncertain.",NA,"None.","OBL_79",0.25,1,0.25,0.75,0.466,208
+"283",282,-22.8,159.5,"OBL",80,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_80",0.25,1,0.25,0.75,0.466,208
+"284",283,-4.2,-1.7,"OBL",81,"VN",1,NA,4,NA,"Hynek et al. 2010","None.","OBL_81",0.25,1,0.75,0.75,0.535,55
+"285",284,-2.6,62.2,"OBL",82,"VN",2,"Level of basin degradation is more consistent with a Robbins and Hynek (2012) basin degradation state of 1.",4,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_82",0.5,1,0.75,0.75,0.672,8
+"286",285,-26.9,-18.3,"OBL",83,"VN",1,NA,3,NA,"Hynek et al. 2010","None.","OBL_83",0.25,1,0.5,0.75,0.501,89
+"287",286,-20.5,87,"OBL",84,"VN",1,NA,4,NA,"Hynek et al. 2010","None.","OBL_84",0.25,1,0.75,0.75,0.535,55
+"288",287,-13.3,96.5,"OBL",85,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",2,NA,"Hynek et al. 2010","None.","OBL_85",0.25,1,0.25,0.75,0.466,208
+"289",288,-21.6,56.2,"OBL",86,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",2,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_86",0.25,1,0.25,0.75,0.466,208
+"290",289,-6.3,94.3,"OBL",87,"VN",1,NA,4,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_87",0.25,1,0.75,0.75,0.535,55
+"291",290,-8.7,149.4,"OBL",88,"VN",1,NA,1,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_88",0.25,1,0,0.75,0.432,296
+"292",291,-16,167.3,"OBL",89,"VN",1,NA,2,"Inlet valleys are heavily eroded and modified so value is uncertain.",NA,"None.","OBL_89",0.25,1,0.25,0.75,0.466,208
+"293",292,-20,170.7,"OBL",90,"VN",1,NA,3,NA,"Hynek et al. 2010","None.","OBL_90",0.25,1,0.5,0.75,0.501,89
+"294",293,-17.4,171.3,"OBL",91,"VN",1,NA,1,"Paleolake is directly fed by the outlet of open-basin lake 92","Hynek et al. 2010","None.","OBL_91",0.25,1,0,0.75,0.432,296
+"295",294,-18.2,171.3,"OBL",92,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",1,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_92",0.25,1,0,0.75,0.432,296
+"296",295,-12.8,16.4,"OBL",93,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_93",0.25,1,0.25,0.75,0.466,208
+"297",296,-53.4,-13.7,"OBL",94,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_94",0.25,1,0.25,0.75,0.466,208
+"298",297,-22.5,-20.5,"OBL",95,"VN",1,NA,4,NA,"Hynek et al. 2010","None.","OBL_95",0.25,1,0.75,0.75,0.535,55
+"299",298,-29.8,147.2,"OBL",96,"VN",1,NA,2,NA,NA,"None.","OBL_96",0.25,1,0.25,0.75,0.466,208
+"300",299,-29.9,147.6,"OBL",97,"VN",1,NA,1,"Paleolake is directly fed by the outlet of open-basin lake 96",NA,"None.","OBL_97",0.25,1,0,0.75,0.432,296
+"301",300,-19.7,78.1,"OBL",98,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_98",0.25,1,0.25,0.75,0.466,208
+"302",301,-18.9,77.6,"OBL",99,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",3,NA,"Hynek et al. 2010","None.","OBL_99",0.25,1,0.5,0.75,0.501,89
+"303",302,-23.4,71,"OBL",100,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_100",0.25,1,0.25,0.75,0.466,208
+"304",303,-23.1,76.5,"OBL",101,"VN",1,NA,2,NA,NA,"None.","OBL_101",0.25,1,0.25,0.75,0.466,208
+"305",304,-23.2,75.6,"OBL",102,"VN",1,NA,2,"Inlet valleys are heavily eroded and modified so value is uncertain.",NA,"None.","OBL_102",0.25,1,0.25,0.75,0.466,208
+"306",305,-22.1,75.9,"OBL",103,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",2,"Inlet valleys are heavily eroded and modified so value is uncertain.",NA,"None.","OBL_103",0.25,1,0.25,0.75,0.466,208
+"307",306,-20.1,78.2,"OBL",104,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",3,NA,"Hynek et al. 2010","None.","OBL_104",0.25,1,0.5,0.75,0.501,89
+"308",307,-41.1,-3,"OBL",105,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",2,NA,"Hynek et al. 2010","None.","OBL_105",0.25,1,0.25,0.75,0.466,208
+"309",308,-63.2,-22.3,"OBL",106,"VN",0,"Paleolake is contained within a heavily degraded crater not mapped by Robbins and Hynek (2012).",2,NA,"Hynek et al. 2010","None.","OBL_106",0.25,1,0.25,0.75,0.466,208
+"310",309,-62.9,-20,"OBL",107,"VN",0,"Paleolake is contained within a heavily degraded crater not mapped by Robbins and Hynek (2012).",2,NA,"Hynek et al. 2010","None.","OBL_107",0.25,1,0.25,0.75,0.466,208
+"311",310,-55.2,-24.4,"OBL",108,"VN",1,NA,1,"Paleolake is directly fed by the outlet of open-basin lake 109",NA,"None.","OBL_108",0.25,1,0,0.75,0.432,296
+"312",311,-54.7,-24.4,"OBL",109,"VN",1,NA,3,NA,"Hynek et al. 2010","None.","OBL_109",0.25,1,0.5,0.75,0.501,89
+"313",312,-52.9,-19,"OBL",110,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",3,NA,"Hynek et al. 2010","None.","OBL_110",0.25,1,0.5,0.75,0.501,89
+"314",313,-12.7,11.7,"OBL",111,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",5,NA,"Hynek et al. 2010","None.","OBL_111",0.25,1,1,0.75,0.569,40
+"315",314,13.2,19.5,"OBL",112,"VN",1,NA,3,NA,"Hynek et al. 2010","None.","OBL_112",0.25,1,0.5,0.75,0.501,89
+"316",315,-59.7,-32.4,"OBL",113,"VN",1,NA,1,"Paleolake is directly fed by the outlet of open-basin lake 122",NA,"None.","OBL_113",0.25,1,0,0.75,0.432,296
+"317",316,-37.2,-9.8,"OBL",114,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",1,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_114",0.25,1,0,0.75,0.432,296
+"318",317,26.8,74.4,"OBL",115,"VN",1,NA,2,"Inlet valleys are heavily eroded and modified so value is uncertain.",NA,"None.","OBL_115",0.25,1,0.25,0.75,0.466,208
+"319",318,-3.8,93.4,"OBL",116,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_116",0.25,1,0.25,0.75,0.466,208
+"320",319,28.7,26.2,"OBL",117,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",1,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_117",0.25,1,0,0.75,0.432,296
+"321",320,32,68.9,"OBL",118,"VN",1,NA,2,"Inlet valleys are heavily eroded and modified so value is uncertain.",NA,"None.","OBL_118",0.25,1,0.25,0.75,0.466,208
+"322",321,30.3,68,"OBL",120,"VN",1,NA,1,"Inlet valleys are heavily eroded and modified so value is uncertain.","Hynek et al. 2010","None.","OBL_120",0.25,1,0,0.75,0.432,296
+"323",322,-16.1,-174.5,"OBL",121,"VN",1,NA,2,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_121",0.25,1,0.25,0.75,0.466,208
+"324",323,-60.1,-31.7,"OBL",122,"VN",0,"Paleolake is contained within a heavily degraded crater not mapped by Robbins and Hynek (2012).",2,NA,"Hynek et al. 2010","None.","OBL_122",0.25,1,0.25,0.75,0.466,208
+"325",324,-20.4,-21.7,"OBL",123,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",6,NA,"Hynek et al. 2010","None.","OBL_123",0.25,1,1,0.75,0.569,40
+"326",325,26.7,33.1,"OBL",124,"VN",1,NA,2,"Inlet valleys are heavily eroded and modified so value is uncertain.",NA,"None.","OBL_124",0.25,1,0.25,0.75,0.466,208
+"327",326,18.9,36.1,"OBL",125,"VN",1,NA,2,"Value taken from outlet valley system.",NA,"None.","OBL_125",0.25,1,0.25,0.75,0.466,208
+"328",327,-21.6,57.6,"OBL",126,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_126",0.25,1,0.25,0.75,0.466,208
+"329",328,2.2,115.9,"OBL",127,"VN",1,NA,2,"Inlet valleys are heavily eroded and modified so value is uncertain.",NA,"None.","OBL_127",0.25,1,0.25,0.75,0.466,208
+"330",329,-33.8,80.9,"OBL",128,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_128",0.25,1,0.25,0.75,0.466,208
+"331",330,-11.9,-4.9,"OBL",129,"VN",1,NA,3,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_129",0.25,1,0.5,0.75,0.501,89
+"332",331,-12,-177.9,"OBL",130,"VN",2,"Level of basin degradation is more consistent with a Robbins and Hynek (2012) basin degradation state of 1.",3,NA,"Hynek et al. 2010","None.","OBL_130",0.5,1,0.5,0.75,0.637,17
+"333",332,-5,22.3,"OBL",131,"VN",1,NA,2,"Inlet valleys are heavily eroded and modified so value is uncertain.",NA,"None.","OBL_131",0.25,1,0.25,0.75,0.466,208
+"334",333,-18,24.7,"OBL",132,"VN",1,NA,3,NA,"Hynek et al. 2010","None.","OBL_132",0.25,1,0.5,0.75,0.501,89
+"335",334,31,19,"OBL",133,"VN",1,NA,3,NA,"Hynek et al. 2010","None.","OBL_133",0.25,1,0.5,0.75,0.501,89
+"336",335,-13.4,161.3,"OBL",134,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",2,NA,"Hynek et al. 2010","None.","OBL_134",0.25,1,0.25,0.75,0.466,208
+"337",336,-39.2,-103.3,"OBL",135,"VN",2,NA,2,NA,"Hynek et al. 2010","None.","OBL_135",0.5,1,0.25,0.75,0.603,34
+"338",337,-38.6,-100.7,"OBL",136,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",2,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_136",0.25,1,0.25,0.75,0.466,208
+"339",338,-26.1,85.4,"OBL",137,"VN",1,NA,2,"Inlet valleys are heavily eroded and modified so value is uncertain.",NA,"None.","OBL_137",0.25,1,0.25,0.75,0.466,208
+"340",339,-19,-6.3,"OBL",138,"VN",0,"Paleolake is contained within a heavily degraded crater not mapped by Robbins and Hynek (2012).",1,"Paleolake is directly fed by the outlet of open-basin lake 66","Hynek et al. 2010","None.","OBL_138",0.25,1,0,0.75,0.432,296
+"341",340,0,28.8,"OBL",139,"VN",1,NA,4,NA,"Hynek et al. 2010","None.","OBL_139",0.25,1,0.75,0.75,0.535,55
+"342",341,-0.4,38.1,"OBL",140,"VN",1,NA,4,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_140",0.25,1,0.75,0.75,0.535,55
+"343",342,-15,-22.2,"OBL",141,"VN",2,"Level of basin degradation is more consistent with a Robbins and Hynek (2012) basin degradation state of 1.",3,NA,"Hynek et al. 2010","None.","OBL_141",0.5,1,0.5,0.75,0.637,17
+"344",343,-48.5,-151,"OBL",142,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",4,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_142",0.25,1,0.75,0.75,0.535,55
+"345",344,-53.9,14.7,"OBL",143,"VN",1,NA,0,"Insufficient image coverage to confidently assign a Strahler Order.","Hynek et al. 2010","None.","OBL_143",0.25,1,0,0.75,0.432,296
+"346",345,-36.3,-11.5,"OBL",144,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",3,NA,"Hynek et al. 2010","None.","OBL_144",0.25,1,0.5,0.75,0.501,89
+"347",346,-31.5,-14,"OBL",145,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",6,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_145",0.25,1,1,0.75,0.569,40
+"348",347,-22.3,-23.6,"OBL",146,"VN",1,NA,3,NA,"Hynek et al. 2010","None.","OBL_146",0.25,1,0.5,0.75,0.501,89
+"349",348,-26.5,-4,"OBL",147,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_147",0.25,1,0.25,0.75,0.466,208
+"350",349,-26.8,-11.1,"OBL",148,"VN",1,NA,2,"Inlet valleys are heavily eroded and modified so value is uncertain.",NA,"None.","OBL_148",0.25,1,0.25,0.75,0.466,208
+"351",350,-10,41.1,"OBL",149,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_149",0.25,1,0.25,0.75,0.466,208
+"352",351,-9,41.5,"OBL",150,"VN",1,NA,4,NA,"Hynek et al. 2010","None.","OBL_150",0.25,1,0.75,0.75,0.535,55
+"353",352,26.4,66.7,"OBL",151,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",2,"Inlet valleys are heavily eroded and modified so value is uncertain.",NA,"None.","OBL_151",0.25,1,0.25,0.75,0.466,208
+"354",353,27.7,67.2,"OBL",152,"VN",1,NA,1,"Paleolake is directly fed by the outlet of open-basin lake 151",NA,"None.","OBL_152",0.25,1,0,0.75,0.432,296
+"355",354,3.1,86.6,"OBL",153,"VN",1,NA,2,NA,NA,"None.","OBL_153",0.25,1,0.25,0.75,0.466,208
+"356",355,-18.7,174.9,"OBL",154,"VN",1,NA,3,NA,"Hynek et al. 2010","None.","OBL_154",0.25,1,0.5,0.75,0.501,89
+"357",356,-11.6,-159.6,"OBL",155,"VN",1,NA,3,NA,NA,"None.","OBL_155",0.25,1,0.5,0.75,0.501,89
+"358",357,-11.2,-159.8,"OBL",156,"VN",0,"Paleolake is contained within a heavily degraded crater not mapped by Robbins and Hynek (2012).",1,"Paleolake is directly fed by the outlet of open-basin lake 155",NA,"None.","OBL_156",0.25,1,0,0.75,0.432,296
+"359",358,-40.4,-54.9,"OBL",157,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",2,NA,NA,"None.","OBL_157",0.25,1,0.25,0.75,0.466,208
+"360",359,-45.2,-58.4,"OBL",158,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",2,NA,"Hynek et al. 2010","None.","OBL_158",0.25,1,0.25,0.75,0.466,208
+"361",360,-37.5,-45.7,"OBL",159,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",3,NA,"Hynek et al. 2010","None.","OBL_159",0.25,1,0.5,0.75,0.501,89
+"362",361,-36.7,-45.2,"OBL",160,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",2,NA,NA,"None.","OBL_160",0.25,1,0.25,0.75,0.466,208
+"363",362,-36.2,-44.6,"OBL",161,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",3,NA,"Hynek et al. 2010","None.","OBL_161",0.25,1,0.5,0.75,0.501,89
+"364",363,-35.7,-44.6,"OBL",162,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",3,NA,"Hynek et al. 2010","None.","OBL_162",0.25,1,0.5,0.75,0.501,89
+"365",364,-37.4,-45.3,"OBL",163,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",2,NA,NA,"None.","OBL_163",0.25,1,0.25,0.75,0.466,208
+"366",365,-11.2,15.7,"OBL",164,"VN",1,NA,3,NA,"Hynek et al. 2010","None.","OBL_164",0.25,1,0.5,0.75,0.501,89
+"367",366,20.8,39.1,"OBL",165,"VN",1,NA,2,"Inlet valleys are heavily eroded and modified so value is uncertain.",NA,"None.","OBL_165",0.25,1,0.25,0.75,0.466,208
+"368",367,-6.4,24.4,"OBL",166,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_166",0.25,1,0.25,0.75,0.466,208
+"369",368,-1.9,102.8,"OBL",167,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",2,NA,NA,"None.","OBL_167",0.25,1,0.25,0.75,0.466,208
+"370",369,9.6,-46.2,"OBL",168,"VN",3,"Level of basin degradation is more consistent with a Robbins and Hynek (2012) basin degradation state of 1.",2,NA,"Hynek et al. 2010","None.","OBL_168",0.75,1,0.25,0.75,0.739,5
+"371",370,-8.6,139.7,"OBL",169,"VN",1,NA,1,"Inlet valley is clearly buried by younger materials.",NA,"None.","OBL_169",0.25,1,0,0.75,0.432,296
+"372",371,-10.3,142.4,"OBL",170,"VN",1,NA,3,NA,"Hynek et al. 2010","None.","OBL_170",0.25,1,0.5,0.75,0.501,89
+"373",372,-21.3,-5.3,"OBL",171,"VN",1,NA,4,NA,"Hynek et al. 2010","None.","OBL_171",0.25,1,0.75,0.75,0.535,55
+"374",373,-10.1,131.8,"OBL",172,"VN",1,NA,3,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_172",0.25,1,0.5,0.75,0.501,89
+"375",374,-10.5,131.4,"OBL",173,"VN",2,NA,3,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_173",0.5,1,0.5,0.75,0.637,17
+"376",375,-10.7,132.5,"OBL",174,"VN",1,NA,4,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_174",0.25,1,0.75,0.75,0.535,55
+"377",376,-22,132.5,"OBL",175,"VN",1,NA,3,NA,"Hynek et al. 2010","None.","OBL_175",0.25,1,0.5,0.75,0.501,89
+"378",377,-27.1,142.1,"OBL",176,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_176",0.25,1,0.25,0.75,0.466,208
+"379",378,-26.9,141.3,"OBL",177,"VN",1,NA,1,"Inlet valleys are heavily eroded and modified so value is uncertain.",NA,"None.","OBL_177",0.25,1,0,0.75,0.432,296
+"380",379,27.3,37.1,"OBL",178,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",2,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_178",0.25,1,0.25,0.75,0.466,208
+"381",380,20.6,32.3,"OBL",179,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",2,"Inlet valleys are heavily eroded and modified so value is uncertain.",NA,"None.","OBL_179",0.25,1,0.25,0.75,0.466,208
+"382",381,-34,179.1,"OBL",180,"VN",1,NA,2,"Inlet valleys are heavily eroded and modified so value is uncertain.",NA,"None.","OBL_180",0.25,1,0.25,0.75,0.466,208
+"383",382,-5.7,46.6,"OBL",181,"VN",1,NA,4,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_181",0.25,1,0.75,0.75,0.535,55
+"384",383,-5.6,57.3,"OBL",182,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_182",0.25,1,0.25,0.75,0.466,208
+"385",384,-5.1,43.8,"OBL",183,"VN",1,NA,5,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_183",0.25,1,1,0.75,0.569,40
+"386",385,-2.8,33.6,"OBL",184,"VN",1,NA,4,NA,"Hynek et al. 2010","None.","OBL_184",0.25,1,0.75,0.75,0.535,55
+"387",386,2.2,45.5,"OBL",185,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_185",0.25,1,0.25,0.75,0.466,208
+"388",387,0.5,42.9,"OBL",186,"VN",1,NA,2,NA,NA,"None.","OBL_186",0.25,1,0.25,0.75,0.466,208
+"389",388,-7.2,43,"OBL",187,"VN",1,NA,4,NA,"Hynek et al. 2010","None.","OBL_187",0.25,1,0.75,0.75,0.535,55
+"390",389,13.1,36.1,"OBL",188,"VN",1,NA,3,"Inlet valleys are heavily eroded and modified so value is uncertain.","Hynek et al. 2010","None.","OBL_188",0.25,1,0.5,0.75,0.501,89
+"391",390,14.9,38.4,"OBL",189,"VN",1,NA,1,"Value taken from outlet valley system.",NA,"None.","OBL_189",0.25,1,0,0.75,0.432,296
+"392",391,-16.5,-18.1,"OBL",190,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",7,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_190",0.25,1,1,0.75,0.569,40
+"393",392,-24.9,6.1,"OBL",191,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",3,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_191",0.25,1,0.5,0.75,0.501,89
+"394",393,-23.5,6.7,"OBL",192,"VN",1,NA,3,NA,"Hynek et al. 2010","None.","OBL_192",0.25,1,0.5,0.75,0.501,89
+"395",394,-4.5,22,"OBL",193,"VN",1,NA,1,"Paleolake is directly fed by the outlet of open-basin lake 131","Hynek et al. 2010","None.","OBL_193",0.25,1,0,0.75,0.432,296
+"396",395,3,86.9,"OBL",194,"VN",1,NA,1,"Value taken from outlet valley system.",NA,"None.","OBL_194",0.25,1,0,0.75,0.432,296
+"397",396,3.5,83.2,"OBL",195,"VN",1,NA,2,NA,NA,"None.","OBL_195",0.25,1,0.25,0.75,0.466,208
+"398",397,0.6,91.3,"OBL",196,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",2,"Inlet valleys are heavily eroded and modified so value is uncertain.",NA,"None.","OBL_196",0.25,1,0.25,0.75,0.466,208
+"399",398,3.3,89.8,"OBL",197,"VN",2,"Level of basin degradation is more consistent with a Robbins and Hynek (2012) basin degradation state of 1.",2,"Value taken from outlet valley system.",NA,"None.","OBL_197",0.5,1,0.25,0.75,0.603,34
+"400",399,5.8,94.6,"OBL",198,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",1,"Value taken from outlet valley system.",NA,"None.","OBL_198",0.25,1,0,0.75,0.432,296
+"401",400,-22.9,158.5,"OBL",199,"VN",1,NA,2,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_199",0.25,1,0.25,0.75,0.466,208
+"402",401,1.1,102.5,"OBL",200,"VN",1,NA,1,"Value taken from outlet valley system.",NA,"None.","OBL_200",0.25,1,0,0.75,0.432,296
+"403",402,-2.4,112.1,"OBL",201,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",3,NA,"Hynek et al. 2010","None.","OBL_201",0.25,1,0.5,0.75,0.501,89
+"404",403,5.2,39.7,"OBL",202,"VN",1,NA,2,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_202",0.25,1,0.25,0.75,0.466,208
+"405",404,-3.8,126.6,"OBL",203,"VN",1,NA,5,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_203",0.25,1,1,0.75,0.569,40
+"406",405,-41.2,-23.2,"OBL",204,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",2,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_204",0.25,1,0.25,0.75,0.466,208
+"407",406,-31.1,25.5,"OBL",205,"VN",1,NA,2,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_205",0.25,1,0.25,0.75,0.466,208
+"408",407,-30.6,21.2,"OBL",206,"VN",1,NA,2,"Value taken from outlet valley system.",NA,"None.","OBL_206",0.25,1,0.25,0.75,0.466,208
+"409",408,-32.8,25.3,"OBL",207,"VN",2,"Level of basin degradation is more consistent with a Robbins and Hynek (2012) basin degradation state of 1.",2,NA,NA,"None.","OBL_207",0.5,1,0.25,0.75,0.603,34
+"410",409,-17.1,161,"OBL",208,"VN",1,NA,2,"Value taken from outlet valley system.",NA,"None.","OBL_208",0.25,1,0.25,0.75,0.466,208
+"411",410,-0.9,101.6,"OBL",209,"VN",1,NA,3,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_209",0.25,1,0.5,0.75,0.501,89
+"412",411,-5.1,-4.5,"OBL",210,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_210",0.25,1,0.25,0.75,0.466,208
+"413",412,-28.3,73.7,"OBL",211,"VN",1,NA,2,"Inlet valleys are heavily eroded and modified so value is uncertain.",NA,"None.","OBL_211",0.25,1,0.25,0.75,0.466,208
+"414",413,-27.7,76.1,"OBL",212,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",2,NA,"Hynek et al. 2010","None.","OBL_212",0.25,1,0.25,0.75,0.466,208
+"415",414,-27,-32.1,"OBL",214,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",2,"Inlet valleys are heavily eroded and modified so value is uncertain.",NA,"None.","OBL_214",0.25,1,0.25,0.75,0.466,208
+"416",415,-30.1,73.4,"OBL",215,"VN",2,NA,1,"Paleolake is directly fed by the outlet of open-basin lake 211",NA,"None.","OBL_215",0.5,1,0,0.75,0.568,53
+"417",416,35.1,21.7,"OBL",216,"VN",1,NA,2,"Inlet valleys are heavily eroded and modified so value is uncertain.",NA,"None.","OBL_216",0.25,1,0.25,0.75,0.466,208
+"418",417,35.6,24.8,"OBL",217,"VN",1,NA,2,"Value taken from outlet valley system.",NA,"None.","OBL_217",0.25,1,0.25,0.75,0.466,208
+"419",418,-37.2,102.3,"OBL",219,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_219",0.25,1,0.25,0.75,0.466,208
+"420",419,-36.5,164.5,"OBL",221,"VN",0,"Paleolake is contained within a heavily eroded inter-crater basin.",2,"Inlet valleys are heavily eroded and modified so value is uncertain.","Hynek et al. 2010","None.","OBL_221",0.25,1,0.25,0.75,0.466,208
+"421",420,-3.2,-26.4,"OBL",222,"VN",2,"Level of basin degradation is more consistent with a Robbins and Hynek (2012) basin degradation state of 1.",2,NA,"Hynek et al. 2010","None.","OBL_222",0.5,1,0.25,0.75,0.603,34
+"422",421,-2.9,-26.3,"OBL",223,"VN",1,NA,4,"Value taken from outlet valley system.","Hynek et al. 2010","None.","OBL_223",0.25,1,0.75,0.75,0.535,55
+"423",422,-38.2,102.2,"OBL",224,"VN",1,NA,2,NA,"Hynek et al. 2010","None.","OBL_224",0.25,1,0.25,0.75,0.466,208
+"424",423,35.2,21.2,"OBL",225,"VN",2,NA,3,NA,"Hynek et al. 2010","None.","OBL_225",0.5,1,0.5,0.75,0.637,17
+"425",424,-29.8,-77.1,"OBL",226,"VN",1,NA,2,NA,NA,"None.","OBL_226",0.25,1,0.25,0.75,0.466,208

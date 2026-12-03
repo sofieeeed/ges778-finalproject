@@ -7,5 +7,45 @@ format: gfm
 ```{r}
 #| label: setup
 
-# 
+library(dplyr)
+library(ggplot2)
+
+# This is the original basin database I used from Goudge et al. (2016). It is 425 ancient lake basins on the surface of Mars
+basins_base <- readxl::read_excel(here::here("data", "basins_base_table.xls"))
+
+# This is the data after I did a bunch of scoring that I don't wanna get into rn (not sorted)
+ranked_basins <- read.csv(here::here("data", "ranked_basins.csv"))
+# sort ranked_basins from lowest to highest score
+ranked_basins <- ranked_basins %>% 
+  arrange(score)
+
 ```
+
+# How do all the basins compare according to my scoring criteria?
+  Idea: chart that shows the number of basins that scoring a certain way
+  
+```{r}
+#| label: comparing-scores
+
+# all basins compared by final score
+ggplot(ranked_basins, aes(score)) +
+  geom_histogram(
+    color="white", 
+    fill = "pink", 
+    linewidth = 0.5
+    ) +
+  labs(
+    x = "Total score", 
+    y = "Number of basins"
+    )
+
+# basins compared by Strahler order (basically how many streams/rivers once flowed into them)
+ggplot(ranked_basins, aes(factor(Strahler))) +
+  geom_bar(color = "white") +
+  labs(
+    x = "Strahler order", 
+    y = "Number of basins"
+    )
+
+```
+
