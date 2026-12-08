@@ -41,11 +41,41 @@ ggplot(ranked_basins, aes(score)) +
 
 # basins compared by Strahler order (basically how many streams/rivers once flowed into them)
 ggplot(ranked_basins, aes(factor(Strahler))) +
-  geom_bar(color = "white") +
+  geom_bar(
+    color = "white",
+    fill = "lightblue"
+    ) +
   labs(
     x = "Strahler order", 
     y = "Number of basins"
     )
 
+# I know dist of basin type already: 205 closed, 220 open
+
+# basins by inlet type: valley fed or isolated inlet
+ranked_basins %>% 
+  count(Inlet)
+
+# basins compared by degredation state (I used this to determine the preservation state of each basin)
+ggplot(ranked_basins, aes(Degr)) +
+  geom_bar(
+    color = "white",
+    fill = "violet"
+    ) +
+  labs(
+    x = "Strahler order", 
+    y = "Number of basins"
+    )
+ranked_basins %>% 
+  count(Degr)
+
 ```
+
+My idea is to map some of the craters that I didn't get to in my capstone, doing a similar process to the Suitability Modeler in ArcGIS Pro, but in R. I think it will be a good practice to learn how to do the same thing, but in a free software.
+
+Idea:
+  Map 1: Map of all 425 basins, colored/sized by some factor, maybe by score
+  Map 2: Map of my top 24 basins
+  Map 3: Chose a quadrangle and map the local craters
+  Map 4: Zoom in one one crater and do smthn
 
