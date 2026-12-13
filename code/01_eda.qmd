@@ -95,6 +95,60 @@ ggplot(ranked_basins, aes(x = Lon, y = Lat, color = score)) +
 ```
 # not really...
 
+# looking at top 24 (basically top 20 but up to 24 shares the same score with 20)
+```{r}
+#| label: top-24
+
+top_24 <- ranked_basins |>
+  filter(rank <= 89) # these equate to rank 24
+
+summary(top_24)
+
+ggplot(top_24, aes(Degr)) +
+  geom_bar(
+    color = "white",
+    fill = "violet"
+    ) +
+  labs(
+    x = "Strahler order", 
+    y = "Number of basins"
+    )
+
+ggplot(top_24, aes(factor(Strahler))) +
+  geom_bar(
+    color = "white",
+    fill = "lightblue"
+    ) +
+  labs(
+    x = "Strahler order", 
+    y = "Number of basins"
+    )
+
+ggplot(top_24, aes(score)) +
+  geom_histogram(
+    color="white", 
+    fill = "pink", 
+    linewidth = 0.5
+    ) +
+  labs(
+    x = "Total score", 
+    y = "Number of basins"
+    )
+```
+
+# what do the top 2 best basins look like?
+```{r}
+#| label: top-2
+
+best_basins <- top_24 |>
+  filter(score == 0.795)
+
+summary(best_basins)
+```
+# they are both pretty preserved (0.75) and a Strahler order of 3
+
+
+
   
   
 
