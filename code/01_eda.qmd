@@ -9,6 +9,12 @@ format: gfm
 
 library(dplyr)
 library(ggplot2)
+library(sf)
+# deeptime reccommended for geologic time, not sure if will need but whatevs
+library(deeptime)
+library(tidyterra)
+library(ggrepel)
+
 
 # This is the original basin database I used from Goudge et al. (2016). It is 425 ancient lake basins on the surface of Mars
 basins_base <- readxl::read_excel(here::here("data", "basins_base_table.xls"))
@@ -56,7 +62,7 @@ ggplot(ranked_basins, aes(factor(Strahler))) +
 ranked_basins %>% 
   count(Inlet)
 
-# basins compared by degredation state (I used this to determine the preservation state of each basin)
+# basins compared by degradation state (I used this to determine the preservation state of each basin)
 ggplot(ranked_basins, aes(Degr)) +
   geom_bar(
     color = "white",
@@ -78,4 +84,91 @@ Idea:
   Map 2: Map of my top 24 basins
   Map 3: Chose a quadrangle and map the local craters
   Map 4: Zoom in one one crater and do smthn
+  
+  maybe compare it to an earth site and say why similar
+  1. do a different way to assign weights and see how they compare
+  
+  
+## Global map of my basins
+``` {r}
+#| label: map
+
+# debugged with Gemini 
+# i COULD NOT get the basemap to load in any way but this
+
+robin <- "+proj=robin +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs"
+
+# load basemap and force its known global extent (-180..180, -90..90)
+# source: https://astrogeology.usgs.gov/search/map/mars_viking_global_color_mosaic_925m
+basemap <- rast(here::here("data", "Mars_Viking_ClrMosaic_global_925m.tif"))
+basemap <- spatSample(basemap, size = 1e6, method = "regular", as.raster = TRUE)
+ext(basemap) <- c(-180, 180, -90, 90)
+crs(basemap) <- "EPSG:4326"
+
+# project raster to robinson cuz i like the look better
+basemap_robin <- project(basemap, robin)
+
+# name the 4 final sites in ranked_basins (everything else stays NA)
+# in_box() = TRUE if a basin is within `tol` degrees of a site in lon and lat
+in_box <- function(lon, lat, lon0, lat0, tol = 1) {
+  abs(lon - lon0) < tol & abs(lat - lat0) < tol
+}
+
+ranked_basins <- ranked_basins |>
+  mutate(
+    Lon180 = if_else(Lon > 180, Lon - 360, Lon),
+    name = case_when(
+      in_box(Lon180, Lat,   77.5,  18.4) ~ "Jezero crater",
+      in_box(Lon180, Lat,  137.4,  -5.4) ~ "Gale crater",
+      in_box(Lon180, Lat,  175.5, -14.6) ~ "Columbia Hills (Gusev crater)",
+      in_box(Lon180, Lat,  -34.0, -26.4) ~ "Holden crater",
+      .default = NA_character_
+    )
+  ) |>
+  select(-Lon180)
+
+# add basins as pts
+pts <- ranked_basins |>
+  mutate(Lon = if_else(Lon > 180, Lon - 360, Lon)) |>
+  st_as_sf(coords = c("Lon", "Lat"), crs = "EPSG:4326") |>
+  st_transform(robin)
+
+# pull out the final sites I ended up choosing (keeps their real scores)
+sites <- pts |> filter(!is.na(name))
+
+# actual map (finally)
+ggplot() +
+  geom_spatraster_rgb(data = basemap_robin, maxcell = 1e6) +
+  geom_sf(data = pts, aes(fill = score), shape = 21,
+          color = "grey75", stroke = 0.2, size = 2.5) +
+  geom_sf(data = sites, aes(fill = score), shape = 21,
+          color = "grey75", stroke = 0.8, size = 4.5) +
+  geom_label_repel(
+    data = sites,
+    aes(label = name, geometry = geometry),
+    stat = "sf_coordinates",
+    size = 3.5, fill = alpha("white", 0.85),
+    min.segment.length = 0, box.padding = 0.6, seed = 1
+  ) +
+  scale_fill_viridis_c(option = "plasma", name = "Preservation score") +
+  coord_sf(datum = NA) +
+  labs(
+    title = "Candidate Sites for Microfossil Preservation on Mars",
+    subtitle = "425 paleolake basins (Goudge et al. 2016) colored by preservation score",
+    caption = "Basemap: Viking MDIM 1.0 color mosaic (USGS) | Robinson projection",
+    x = NULL, y = NULL
+  ) +
+  theme_minimal() +
+  theme(
+    panel.grid = element_blank(),
+    panel.background = element_blank(),
+    legend.position = "bottom",
+    legend.key.width = unit(1.5, "cm"),
+    plot.title = element_text(size = 12),
+    plot.subtitle = element_text(size = 8),
+    plot.caption = element_text(hjust = 1, size = 6)
+  )
+```
+
+
 
