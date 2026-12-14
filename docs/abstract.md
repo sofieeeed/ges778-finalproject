@@ -14,4 +14,6 @@ There are four visualizations in this project:
   1. Global basins map: shows all 425 basins from Goudge et al. (2016) across the Martian surface, colored by their score that I
   gave them during my basin screening process
   2. Score breakdown chart: shows the four basins I ended up selecting by how their final score was created
-  3. 
+  3. Aeolis quadrange map: two of the four sites I ended up selecting, Gale and Gusev, fall within the Aeolis
+  quadrangle (MC-23). This map uses Aeolis as a case study to look more closely at how basins score at a 
+  local scale

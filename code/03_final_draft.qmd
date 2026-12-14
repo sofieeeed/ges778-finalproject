@@ -255,4 +255,104 @@ ggsave(
 
 ```
 
+```{r}
+#| label: aeolis-map
+#| fig-width: 6.5
+#| fig-height: 4.5
+#| fig-alt: ""
+
+aeolis <- c(xmin = 135, xmax = 180, ymin = -30, ymax = 0)
+
+aeolis_basins <- ranked_basins |>
+  filter(
+    between(Lon, aeolis["xmin"], aeolis["xmax"]),
+    between(Lat, aeolis["ymin"], aeolis["ymax"])
+  ) |>
+  st_as_sf(coords = c("Lon", "Lat"), crs = "EPSG:4326")
+
+gale_gus <- sites_sf |>
+  filter(name %in% c("Gale crater", "Gusev crater")) |>
+  st_transform("EPSG:4326")
+
+aeolis_bm <- crop(basemap, ext(aeolis))
+
+aeolis_map <-
+  ggplot() +
+  geom_spatraster_rgb(data = aeolis_bm) +
+  geom_sf(
+    data = aeolis_basins,
+    aes(
+      fill = score,
+      shape = Type,
+      ), 
+    color = "grey75",
+    size = 3.5,
+    alpha = 0.75
+  ) +   
+   geom_sf(
+    data = gale_gus,
+    aes(
+      fill = score, 
+      shape = Type
+      ),
+    color = "grey75", 
+    stroke = 1, 
+    size = 5,
+    alpha = 0.5,
+    show.legend = FALSE
+  ) +
+  geom_label_repel(
+    data = gale_gus,
+    aes(label = name, geometry = geometry),
+    stat = "sf_coordinates",
+    nudge_y = 3,
+    direction = "y",
+    size = 3.5, 
+    fill = alpha("white", 0.85),
+    min.segment.length = 0, 
+    box.padding = 0.6, 
+    seed = 2
+  ) +
+  scale_shape_manual(
+    values = c("CBL" = 21, "OBL" = 24),
+    labels = c("CBL" = "Closed basin", "OBL" = "Open basin")
+  ) +
+  scale_fill_viridis_c(option = "plasma") +
+  labs(
+    title = "Paleolake Basin Screening Results in the Aeolis Quadrangle (MC-23)",
+    subtitle = "Basins are colored by a preliminary screening score, with shape cooresponding to its type. \nGale and Gusev craters were selected for site-specific mapping.",
+    x = NULL,
+    y = NULL,
+    caption = "Basemap: USGS Viking color mosaic, 925m", 
+    fill = "Score",
+    shape = "Basin type"
+  ) +
+  coord_sf(xlim = aeolis[c("xmin", "xmax")], ylim = aeolis[c("ymin", "ymax")], expand = FALSE) +
+  guides(shape = guide_legend(override.aes = list(fill = "grey75"))) +
+  theme_minimal() + 
+  theme(
+    panel.grid = element_blank(),
+    panel.background = element_blank(),
+    legend.position = "right",
+    legend.title.position = "top",
+    legend.title = element_text(hjust = 0.5), 
+    legend.key.width = unit(0.75, "cm"),
+    plot.title = element_text(size = 12),
+    plot.subtitle = element_text(size = 8),
+    plot.caption = element_text(hjust = 1, size = 6)
+  )
+
+aeolis_map
+
+ggsave(
+  here::here("plots", "dominesey-aeolis-map.png"),
+  aeolis_map, 
+  width = 6.5, 
+  height = 4.5,
+  dpi = 300
+  )
+
+```
+
+
 
