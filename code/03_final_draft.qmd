@@ -41,7 +41,8 @@ grat <- st_graticule(
 #| label: final-all-basins
 #| fig-width: 6.5
 #| fig-height: 5
-#| fig-alt: ""
+#| fig-alt: "Global map of Mars in a Robinson projection over a true color image taken by NASA's Viking, showing 425 paleolake basins as points, colored a preliminary screening score ranging from about 0.35 (dark blue) to 0.8 (yellow). Basins are mainly clusted around the southern highlands and along the equatorial belt. Four sites are labeled specifically: Gale and Holden Craters (scores of around 0.7), Gusev Crater (score around 0.6), and Jezero Crater (score around 0.5)."
+
 
 in_box <- function(lon, lat, lon0, lat0, tol = 1) {
   abs(lon - lon0) < tol & abs(lat - lat0) < tol
@@ -53,7 +54,7 @@ basins_sf <- ranked_basins |>
     name = case_when(
       in_box(Lon, Lat,   77.5,  18.4) ~ "Jezero crater",
       in_box(Lon, Lat,  137.4,  -5.4) ~ "Gale crater",
-      in_box(Lon, Lat,  175.5, -14.6) ~ "Columbia Hills (Gusev crater)",
+      in_box(Lon, Lat,  175.5, -14.6) ~ "Gusev crater",
       in_box(Lon, Lat,  -34.0, -26.4) ~ "Holden crater",
       .default = NA_character_
     )
@@ -110,8 +111,8 @@ global_basins_map <-
   scale_y_continuous(breaks = seq(-60, 60, 30)) +
   labs(
     title = "Paleolake Basin Screening Results on Mars for Microfossil Preservation", 
-    subtitle = "Colored by scoring basins based on degredation status, Strahler order, inlet type, and basin type. \nThe labeled basins were selected for site-specific mapping.", 
-    caption = "Basemap: USGS Viking color mosaic, 952m",
+    subtitle = "Basins are colored by a preliminary screening score that based on degredation status, Strahler order, inlet type, and basin type. \nThe labeled basins were selected for site-specific mapping.", 
+    caption = "Basemap: USGS Viking color mosaic, 925m",
     x = NULL,
     y = NULL,
     fill = "Score"
