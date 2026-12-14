@@ -148,28 +148,25 @@ summary(best_basins)
 they are both pretty preserved (0.75) and a Strahler order of 3
 
 # What do the basins I selected look like?
+  - perhaps a stacked bar showing what contributes to score
 ```{r}
 #| label: selected-sites
 
-# same func i used over in the final draft to label my selected sites
-in_box <- function(lon, lat, lon0, lat0, tol = 1) {
-  abs(lon - lon0) < tol & abs(lat - lat0) < tol
-}
+# selected sites
+site_ids <- c(
+  "CBL_204" = "Holden crater",
+  "CBL_97"  = "Gale crater",
+  "OBL_50"  = "Gusev crater",
+  "OBL_45"  = "Jezero crater"
+)
 
-selected_basins <- ranked_basins |>
-  mutate(
-    Lon = if_else(Lon > 180, Lon - 360, Lon),
-    name = case_when(
-      in_box(Lon, Lat,   77.5,  18.4) ~ "Jezero crater",
-      in_box(Lon, Lat,  137.4,  -5.4) ~ "Gale crater",
-      in_box(Lon, Lat,  175.5, -14.6) ~ "Gusev crater",
-      in_box(Lon, Lat,  -34.0, -26.4) ~ "Holden crater",
-      .default = NA_character_
-    )
-  ) |>
-  filter(!is.na(name))
+selected_sites <- ranked_basins |>
+  filter(basin_id %in% names(site_ids))
 
+summary(selected_sites)
 ```
+
+
 
 
 

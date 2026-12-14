@@ -103,6 +103,59 @@ ggplot() +
 ```
 How do the basins I selected look against each other?
 ```{r}
+#| label: selected-sites-breakdown
+
+# selected sites
+site_ids <- c(
+  "CBL_204" = "Holden crater",
+  "CBL_97"  = "Gale crater",
+  "OBL_50"  = "Gusev crater",
+  "OBL_45"  = "Jezero crater"
+)
+
+# weights of each criterion
+weights <- c(
+  score_preserve = 0.546,
+  score_inlet    = 0.232,
+  score_order    = 0.138,
+  score_type     = 0.084
+)
+
+# shenanigans with the table so it'll match my vision
+breakdown <- ranked_basins |>
+  filter(basin_id %in% names(site_ids)) |>
+  mutate(name = site_ids[basin_id]) |>
+  select(name, score, all_of(names(weights))) |>
+  pivot_longer(all_of(names(weights)),
+               names_to = "criterion", values_to = "subscore") |>
+  mutate(
+    contribution = subscore * weights[criterion],
+    criterion = factor(criterion,
+      levels = names(weights),
+      labels = c("Degredation", "Inlet type",
+                 "Strahler order", "Basin type")
+    )
+  )
+
+ggplot(
+  breakdown, 
+  aes(x = contribution, y = reorder(name, score), fill = criterion)
+  ) +
+  geom_col(
+    width = 0.5, 
+    color = "white",
+    linewidth = 0.3
+    ) +
+  geom_text(
+    data = distinct(breakdown, name, score),
+    aes(x = score, y = name, label = round(score, 2)),
+    inherit.aes = FALSE, 
+    hjust = -0.2,
+    size = 3.5
+  ) +
+  scale_fill_brewer(palette = "Pastel1") +
+  scale_x_continuous(limits = c(0, 1), expand = c(0, 0)) +
+  theme_minimal() 
 
 ```
 

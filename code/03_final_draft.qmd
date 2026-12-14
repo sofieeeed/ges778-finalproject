@@ -40,22 +40,16 @@ grat <- st_graticule(
 ```{r}
 #| label: final-all-basins
 #| fig-width: 6.5
-#| fig-height: 5
+#| fig-height: 6
 #| fig-alt: "Global map of Mars in a Robinson projection over a true color image taken by NASA's Viking, showing 425 paleolake basins as points, colored a preliminary screening score ranging from about 0.35 (dark blue) to 0.8 (yellow). Basins are mainly clusted around the southern highlands and along the equatorial belt. Four sites are labeled specifically: Gale and Holden Craters (scores of around 0.7), Gusev Crater (score around 0.6), and Jezero Crater (score around 0.5)."
-
-
-in_box <- function(lon, lat, lon0, lat0, tol = 1) {
-  abs(lon - lon0) < tol & abs(lat - lat0) < tol
-}
 
 basins_sf <- ranked_basins |>
   mutate(
-    Lon = if_else(Lon > 180, Lon - 360, Lon),
     name = case_when(
-      in_box(Lon, Lat,   77.5,  18.4) ~ "Jezero crater",
-      in_box(Lon, Lat,  137.4,  -5.4) ~ "Gale crater",
-      in_box(Lon, Lat,  175.5, -14.6) ~ "Gusev crater",
-      in_box(Lon, Lat,  -34.0, -26.4) ~ "Holden crater",
+      basin_id == "OBL_45" ~ "Jezero crater",
+      basin_id == "CBL_97" ~ "Gale crater",
+      basin_id == "OBL_50" ~ "Gusev crater",
+      basin_id == "CBL_204" ~ "Holden crater",
       .default = NA_character_
     )
   ) |>
@@ -135,8 +129,56 @@ ggsave(
   here::here("plots", "dominesey-global-basins-map.png"),
   global_basins_map, 
   width = 6.5, 
-  height = 5,
+  height = 6,
   dpi = 300
   )
 ```
+
+```{r}
+#| label: selected-sites-score-breakdown
+#| fig-width: 6.5
+#| fig-height: 6
+#| fig-alt: ""
+
+site_ids <- c(
+  "CBL_204" = "Holden crater",
+  "CBL_97"  = "Gale crater",
+  "OBL_50"  = "Gusev crater",
+  "OBL_45"  = "Jezero crater"
+)
+
+weights <- c(
+  score_preserve = 0.546,
+  score_inlet    = 0.232,
+  score_order    = 0.138,
+  score_type     = 0.084
+)
+
+breakdown <- ranked_basins |>
+  filter(basin_id %in% names(site_ids)) |>
+  mutate(name = site_ids[basin_id]) |>
+  select(name, score, all_of(names(weights))) |>
+  pivot_longer(all_of(names(weights)),
+               names_to = "criterion", values_to = "subscore") |>
+  mutate(
+    contribution = subscore * weights[criterion],
+    criterion = factor(criterion,
+      levels = names(weights),
+      labels = c("Degredation", "Inlet type",
+                 "Strahler order", "Basin type")
+    )
+  )
+
+score_breakdown <-
+  ggplot(
+    score_breakdown, 
+    aes(x = contribution, y = reorder(name, score), fill = criterion)
+  ) + 
+  geom_col(
+    width = 0.5,
+    
+  )
+
+```
+
 
