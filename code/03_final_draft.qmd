@@ -295,10 +295,9 @@ aeolis_map <-
       fill = score, 
       shape = Type
       ),
-    color = "grey75", 
-    stroke = 1, 
+    color = "white", 
+    stroke = 1,
     size = 5,
-    alpha = 0.5,
     show.legend = FALSE
   ) +
   geom_label_repel(
@@ -317,10 +316,10 @@ aeolis_map <-
     values = c("CBL" = 21, "OBL" = 24),
     labels = c("CBL" = "Closed basin", "OBL" = "Open basin")
   ) +
-  scale_fill_viridis_c(option = "plasma") +
+  scale_fill_viridis_c(option = "plasma", limits = range(ranked_basins$score)) +
   labs(
     title = "Paleolake Basin Screening Results in the Aeolis Quadrangle (MC-23)",
-    subtitle = "Basins are colored by a preliminary screening score, with shape cooresponding to its type. \nGale and Gusev craters were selected for site-specific mapping.",
+    subtitle = "The median score within this quadrangle is 0.5350, slightly higher than the global median of 0.4660.",
     x = NULL,
     y = NULL,
     caption = "Basemap: USGS Viking color mosaic, 925m", 
