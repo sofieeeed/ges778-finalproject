@@ -1,6 +1,6 @@
 ---
 title: Sketches
-author: Your name
+author: Sofia Dominesey
 format: gfm
 ---
 
@@ -160,6 +160,58 @@ ggplot(
   theme_minimal() 
 
 ```
+
+```{r}
+#| label: top-10-sketch
+
+# pull out top 10 again like I did in EDA
+top_10 <- ranked_basins |>
+  filter(min_rank(desc(score)) <= 10)
+
+# be able to show my selected 4 and if they overlap with the top 10 or not -> 3 shapes
+highlight <- basins_robin |>
+  mutate(
+    score_rank = min_rank(desc(score)),
+    name = unname(site_ids[basin_id])
+  ) |>
+  filter(basin_id %in% top_10$basin_id | !is.na(name)) |>
+  mutate(
+    group = case_when(
+      basin_id %in% top_10$basin_id & !is.na(name) ~ "Top 10 + selected",
+      basin_id %in% top_10$basin_id                ~ "Top 10 only",
+      .default                                     = "Selected only"
+    ),
+    label = if_else(is.na(name), basin_id, name)
+  )
+
+# mappy
+ggplot() +
+  geom_spatraster_rgb(data = basemap_robin, maxcell = 1e6) +
+  geom_sf(
+    data = basins_robin, 
+    color = "grey85", 
+    size = 0.8, 
+    alpha = 0.5
+    ) +
+  geom_sf(
+    data = highlight,
+    aes(fill = group, shape = group),
+    color = "grey75", 
+    size = 3.5
+  ) +
+  geom_label_repel(
+    data = highlight,
+    aes(label = label, geometry = geometry),
+    stat = "sf_coordinates",
+    seed = 2,
+    alpha = 0.75
+  ) +
+  scale_shape_manual(values = c(21, 22, 23)) +
+  coord_sf(datum = NA) +
+  theme_void()
+
+```
+
 
 
 

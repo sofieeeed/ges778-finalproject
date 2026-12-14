@@ -166,6 +166,35 @@ selected_sites <- ranked_basins |>
 summary(selected_sites)
 ```
 
+narrowing down to top 10:
+```{r}
+#| label: top-10
+
+top_10 <- ranked_basins |>
+  filter(rank <= 10) # these equate to rank 24
+
+summary(top_10)
+```
+median score for top 10: 0.7155
+median for my selected: 0.6305
+
+this is a pretty significant difference b/c the range is only .34-.80 globally
+
+I think only 1 of my picks overlaps with the top 10 but lets check:
+
+```{r}
+#| label: overlap
+
+my_sites <- top_10 |>
+  filter(basin_id %in% names(site_ids))
+
+```
+
+nvm its 2 --> Gale and Holden
+
+map 4 -> top 10 sites
+
+
 
 
   

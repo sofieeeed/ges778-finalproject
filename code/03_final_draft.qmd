@@ -140,7 +140,7 @@ ggsave(
 #| label: selected-sites-score-breakdown
 #| fig-width: 6.5
 #| fig-height: 6
-#| fig-alt: ""
+#| fig-alt: "Horizontal stacked bar chart showing how the total screening score was built for four selected paleolake basins, ordered from highest to lowest score. Each bar is divided into four weighted criteria: degradation, inlet type, Strahler order, and basin type. Holden and Gale craters tie for the highest total score at 0.69, with identical contributions of 0.27 from degradation, 0.23 from inlet type, 0.10 from Strahler order, and 0.08 from basin type. Gusev crater scores 0.57 and Jezero crater scores 0.50; both receive only 0.14 from preservation because they are heavily degraded, which accounts for most of the gap ebtween the scores. All four sites receive the same 0.23 contribution from inlet type because all of them were valley-fed networks."
 
 site_ids <- c(
   "CBL_204" = "Holden crater",
@@ -157,7 +157,7 @@ weights <- c(
 )
 
 criterion_labels <- c(
-  "Degradation", 
+  "Preservation status", 
   "Inlet type", 
   "Strahler order", 
   "Basin type"
@@ -239,6 +239,7 @@ score_breakdown_chart <-
     legend.position = "top",
     panel.grid.major.y = element_blank(),
     panel.grid.minor = element_blank(),
+    plot.title.position = "plot",
     plot.title = element_text(size = 12),
     plot.subtitle = element_text(size = 8)
   )
@@ -259,7 +260,7 @@ ggsave(
 #| label: aeolis-map
 #| fig-width: 6.5
 #| fig-height: 4.5
-#| fig-alt: ""
+#| fig-alt: "Map of the Aeolis quadrangle on Mars, spanning 0 to 30 degrees south and 135 to 180 degrees east, over a Viking color mosaic. Paleolake basins are shown as points colored by screening score, with circles encoding for closed basins and triangles for open basins. Most scores fall between about 0.4 and 0.6, and the lowest-scoring basins are closed basins. Gale crater, near the northwest corner, has the highest score in the quadrangle at about 0.69. Gusev crater, in the east, scores about 0.57. The median score within the quadrangle is 0.535, compared with a global median of 0.466."
 
 aeolis <- c(xmin = 135, xmax = 180, ymin = -30, ymax = 0)
 
@@ -352,6 +353,31 @@ ggsave(
   )
 
 ```
+
+```{r}
+#| label: top-10-overlap-map
+#| fig-width: 6.5
+#| fig-height: 6
+#| fig-alt: ""
+
+
+top10_overlap_map <-
+  ggplot() + 
+  geom_spatraster_rgb(
+    data = basemap_robin, 
+    maxcell = 1e6
+    ) +
+  
+ggsave(
+  here::here("plots", "dominesey-top-10-overlap-map.png"),
+  top10_pverlap_map, 
+  width = 6.5, 
+  height = 4.5,
+  dpi = 300
+  )
+
+```
+
 
 
 
