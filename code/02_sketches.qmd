@@ -18,7 +18,7 @@ library(ggrepel)
 ranked_basins <- read.csv(here::here("data", "ranked_basins.csv"))
 ```
 
-# global map of my basins
+# global map of all 425 basins, by score
 ```{r}
 #| label: map
 
@@ -37,65 +37,21 @@ crs(basemap) <- "EPSG:4326"
 # project raster to robinson cuz i like the look better
 basemap_robin <- project(basemap, robin)
 
-# name the 4 final sites in ranked_basins (everything else stays NA)
-# in_box() = TRUE if a basin is within `tol` degrees of a site in lon and lat
-in_box <- function(lon, lat, lon0, lat0, tol = 1) {
-  abs(lon - lon0) < tol & abs(lat - lat0) < tol
-}
-
-ranked_basins <- ranked_basins |>
-  mutate(
-    Lon180 = if_else(Lon > 180, Lon - 360, Lon),
-    name = case_when(
-      in_box(Lon180, Lat,   77.5,  18.4) ~ "Jezero crater",
-      in_box(Lon180, Lat,  137.4,  -5.4) ~ "Gale crater",
-      in_box(Lon180, Lat,  175.5, -14.6) ~ "Columbia Hills (Gusev crater)",
-      in_box(Lon180, Lat,  -34.0, -26.4) ~ "Holden crater",
-      .default = NA_character_
-    )
-  ) |>
-  select(-Lon180)
-
 # add basins as pts
-ranked_basins <- ranked_basins |>
+basins_sf <- ranked_basins |>
   mutate(Lon = if_else(Lon > 180, Lon - 360, Lon)) |>
   st_as_sf(coords = c("Lon", "Lat"), crs = "EPSG:4326") |>
   st_transform(robin)
 
-# pull out the final sites I ended up choosing (keeps their real scores)
-sites <- ranked_basins |> filter(!is.na(name))
-
 # actual map (finally)
 ggplot() +
   geom_spatraster_rgb(data = basemap_robin, maxcell = 1e6) +
-  geom_sf(data = ranked_basins, aes(fill = score), shape = 21,
+  geom_sf(data = basins_sf, aes(fill = score), shape = 21,
           color = "grey75", stroke = 0.2, size = 2.5) +
-  geom_sf(data = sites, aes(fill = score), shape = 21,
-          color = "grey75", stroke = 0.8, size = 4.5) +
-  geom_label_repel(
-    data = sites,
-    aes(label = name, geometry = geometry),
-    stat = "sf_coordinates",
-    size = 3.5, fill = alpha("white", 0.85),
-    min.segment.length = 0, box.padding = 0.6, seed = 1
-  ) +
-  scale_fill_viridis_c(option = "plasma", name = "Preservation score") +
+  scale_fill_viridis_c(option = "plasma") +
   coord_sf(datum = NA) +
-  labs(
-    title = "Candidate Sites for Microfossil Preservation on Mars",
-    subtitle = "425 paleolake basins (Goudge et al. 2016) colored by preservation score",
-    caption = "Basemap: Viking MDIM 1.0 color mosaic (USGS) | Robinson projection",
-    x = NULL, y = NULL
-  ) +
   theme_minimal() +
-  theme(
-    panel.grid = element_blank(),
-    panel.background = element_blank(),
-    legend.position = "bottom",
-    legend.key.width = unit(1.5, "cm"),
-    plot.title = element_text(size = 12),
-    plot.subtitle = element_text(size = 8),
-    plot.caption = element_text(hjust = 1, size = 6)
-  )
+  theme_void()
+
 ```
 
