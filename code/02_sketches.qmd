@@ -29,29 +29,82 @@ robin <- "+proj=robin +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs"
 
 # load basemap and force its known global extent (-180..180, -90..90)
 # source: https://astrogeology.usgs.gov/search/map/mars_viking_global_color_mosaic_925m
-basemap <- rast(here::here("data", "Mars_Viking_ClrMosaic_global_925m.tif"))
-basemap <- spatSample(basemap, size = 1e6, method = "regular", as.raster = TRUE)
-ext(basemap) <- c(-180, 180, -90, 90)
-crs(basemap) <- "EPSG:4326"
+basemap_full <- rast(here::here("data", "Mars_Viking_ClrMosaic_global_925m.tif"))
+basemap_full <- spatSample(basemap_full, size = 1e6, method = "regular", as.raster = TRUE)
+ext(basemap_full) <- c(-180, 180, -90, 90)
+crs(basemap_full) <- "EPSG:4326"
 
 # project raster to robinson cuz i like the look better
-basemap_robin <- project(basemap, robin)
+basemap_robin <- project(basemap_full, robin)
 
 # add basins as pts
 basins_sf <- ranked_basins |>
   mutate(Lon = if_else(Lon > 180, Lon - 360, Lon)) |>
-  st_as_sf(coords = c("Lon", "Lat"), crs = "EPSG:4326") |>
-  st_transform(robin)
+  st_as_sf(coords = c("Lon", "Lat"), crs = "EPSG:4326")
+
+basins_robin <- basins_sf |>
+    st_transform(robin)
 
 # actual map (finally)
 ggplot() +
-  geom_spatraster_rgb(data = basemap_robin, maxcell = 1e6) +
-  geom_sf(data = basins_sf, aes(fill = score), shape = 21,
-          color = "grey75", stroke = 0.2, size = 2.5) +
+  geom_spatraster_rgb(
+    data = basemap_robin, 
+    maxcell = 1e6
+    ) +
+  geom_sf(
+    data = basins_robin, 
+    aes(fill = score), 
+    shape = 21,
+    color = "grey75", 
+    stroke = 0.2, 
+    size = 2.5
+    ) +
   scale_fill_viridis_c(option = "plasma") +
   coord_sf(datum = NA) +
   theme_minimal() +
   theme_void()
 
 ```
+
+So I know that Gale and Gusev (two of my final chosen basins) are in the same quadrange (Aeolis). I wanna zoom in and look at the stuff within that quadrange.
+
+```{r}
+#| label: aeolis-quadrange
+
+# bbox around aeolis quadrange
+aeolis <- st_bbox(c(xmin = 135, xmax = 180, ymin = -30, ymax = 0),
+                  crs = st_crs(4326)) |>
+  st_as_sfc()
+
+# basins w/in aeolis
+aeolis_basins <- st_filter(basins_sf, aeolis)
+
+# crop basemap
+aeolis_base <- crop(basemap_full, ext(135, 180, -30, 0))
+
+# aeolis map
+ggplot() +
+  geom_spatraster_rgb(
+    data = aeolis_base,
+    maxcell = 2e6
+    ) +
+  geom_sf(
+    data = aeolis_basins, 
+    aes(fill = score), 
+    shape = 21,
+    color = "grey75", 
+    stroke = 0.3, 
+    size = 3
+    ) +
+  scale_fill_viridis_c(option = "plasma") +
+  coord_sf(expand = FALSE) +
+  theme_minimal()
+
+```
+How do the basins I selected look against each other?
+```{r}
+
+```
+
+
 
