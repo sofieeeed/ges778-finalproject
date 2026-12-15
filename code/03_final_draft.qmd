@@ -1,6 +1,6 @@
 ---
 title: Final draft
-author: Your name
+author: Sofia Dominesey
 format: gfm
 ---
 
@@ -12,6 +12,7 @@ library(ggplot2)
 library(sf)
 library(tidyterra)
 library(ggrepel)
+library(terra)
 
 ranked_basins <- read.csv(here::here("data", "ranked_basins.csv")) 
 
@@ -101,7 +102,7 @@ global_basins_map <-
   scale_fill_viridis_c(option = "plasma") +
   coord_sf(
     datum = st_crs(4326),
-    label_graticule = "SW"
+    label_graticule = "W"
     ) +
   scale_x_continuous(breaks = seq(-180, 180, 60)) +
   scale_y_continuous(breaks = seq(-60, 60, 30)) +
@@ -122,6 +123,7 @@ global_basins_map <-
     legend.title = element_text(hjust = 0.5), 
     legend.key.width = unit(1.5, "cm"),
     plot.title = element_text(size = 12),
+    plot.title.position = "plot",
     plot.subtitle = element_text(size = 8),
     plot.caption = element_text(hjust = 1, size = 6)
   )
@@ -206,7 +208,7 @@ score_breakdown_chart <-
   ) +
    geom_text(
     data = breakdown |> filter(contribution > 0),
-    aes(label = sprintf("%.2f", contribution)),
+    aes(label = sprintf("%.3f", contribution)),
     position = position_stack(vjust = 0.5, reverse = TRUE),
     color = "white",
     size = 3,
@@ -230,7 +232,7 @@ score_breakdown_chart <-
     title = "Microfossil Preservation Potential Score Breakdown of Selected Paleolake Basins",
     subtitle = "Each segment is a criterion's subscore multiplied by its weight.",
     x = "Weighted Score Contribution",
-    y = "Name",
+    y = NULL,
     fill = NULL
   ) +
   coord_cartesian(clip = "off") +
@@ -333,6 +335,7 @@ aeolis_map <-
   theme(
     panel.grid = element_blank(),
     panel.background = element_blank(),
+    plot.title.position = "plot",
     legend.position = "right",
     legend.title.position = "top",
     legend.title = element_text(hjust = 0.5), 
@@ -357,20 +360,104 @@ ggsave(
 ```{r}
 #| label: top-10-overlap-map
 #| fig-width: 6.5
-#| fig-height: 6
-#| fig-alt: ""
+#| fig-height: 4.5
+#| fig-alt: "Global map of Mars in a Robinson projection over a true color image taken by NASA's Viking, comparing the ten highest-scoring paleolake basins with the four sites selected for site-specific mapping. All 425 screened basins appear as pale grey points. The top 10 basins are shown as circles colored by screening score, all between about 0.67 and 0.80, and are labeled by basin ID. The selected sites that did not make the top 10 are shown as squares: Jezero crater in the northern hemisphere, with a score of about 0.50, and Gusev crater near the eastern edge of the map, at about 0.57. Gale and Holden craters, shown as diamonds, are the only two basins that are both selected sites and in the top 10, each scoring 0.69."
 
+top_10 <- ranked_basins |>
+  filter(min_rank(desc(score)) <= 10)
+
+overlap_sf <- basins_sf |>
+  filter(basin_id %in% top_10$basin_id | !is.na(name)) |>
+  mutate(
+    group = case_when(
+      basin_id %in% top_10$basin_id & !is.na(name) ~ "Top 10 and selected",
+      basin_id %in% top_10$basin_id                ~ "Top 10 only",
+      .default                                     = "Selected only"
+    ),
+    group = factor(group, levels = c("Top 10 and selected", "Top 10 only", "Selected only")),
+    label = if_else(is.na(name), basin_id, name)
+  )
 
 top10_overlap_map <-
   ggplot() + 
   geom_spatraster_rgb(
     data = basemap_robin, 
     maxcell = 1e6
+    ) +  
+  geom_sf(
+    data = grat, 
+    color = "white", 
+    alpha = 0.4, 
+    linewidth = 0.2
     ) +
+  geom_sf(
+    data = basins_sf,
+    color = "grey85",
+    size = 1,
+    alpha = 0.5
+  ) +   
+  geom_sf(
+    data = overlap_sf,
+    aes(
+      fill = score, 
+      shape = group
+      ),
+    alpha = 0.75,
+    size = 5
+  ) +
+  geom_label_repel(
+    data = overlap_sf,
+    aes(
+      label = label, 
+      geometry = geometry
+      ),
+    stat = "sf_coordinates",
+    size = 3,
+    fill = alpha("white", 0.85),
+    point.padding = 0.3,
+    min.segment.length = 0,
+    point.size = 3,
+    box.padding = 0.6,
+    max.overlaps = Inf,
+    seed = 2
+  ) +
+  scale_shape_manual(values = c(
+    "Top 10 and selected" = 23, 
+    "Top 10 only" = 21, 
+    "Selected only" = 22)
+    ) +  
+  scale_fill_viridis_c(option = "plasma", limits = range(ranked_basins$score)) +
+  coord_sf(
+    datum = st_crs(4326),
+    label_graticule = "W"
+  ) +
+  scale_x_continuous(breaks = seq(-180, 180, 60)) +
+  scale_y_continuous(breaks = seq(-60, 60, 30)) +
+  labs(
+    title = "Top-scoring Paleolake Basins Compared to Selected Sites",
+    subtitle = "Two of the four selected sites, Gale and Holden craters, are among the top 10-ranked sites. \nPale grey dots show all 425 screened basins.",
+    caption = "Basemap: USGS Viking color mosaic, 925m",
+    x = NULL,
+    y = NULL,
+    fill = "Score",
+    shape = NULL
+  ) +
+  theme_minimal() +
+  theme(
+    panel.grid = element_blank(),
+    panel.background = element_blank(),
+    legend.position = "bottom",
+    plot.title.position = "plot",
+    plot.title = element_text(size = 12),
+    plot.subtitle = element_text(size = 8),
+    plot.caption = element_text(hjust = 1, size = 6)
+  )
+top10_overlap_map
+  
   
 ggsave(
   here::here("plots", "dominesey-top-10-overlap-map.png"),
-  top10_pverlap_map, 
+  top10_overlap_map, 
   width = 6.5, 
   height = 4.5,
   dpi = 300

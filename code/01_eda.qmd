@@ -1,6 +1,6 @@
 ---
 title: EDA
-author: Your name
+author: Sofia Dominesey
 format: gfm
 ---
 

@@ -10,10 +10,9 @@ format: gfm
 library(dplyr)
 library(ggplot2)
 library(sf)
-# deeptime reccommended for geologic time, not sure if will need but whatevs
-library(deeptime)
 library(tidyterra)
 library(ggrepel)
+library(terra)
 
 ranked_basins <- read.csv(here::here("data", "ranked_basins.csv"))
 ```
